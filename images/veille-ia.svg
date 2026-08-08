@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#0d1321"/>
+  <circle cx="300" cy="180" r="80" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="300" cy="180" r="50" fill="rgba(37,99,235,0.2)"/>
+  <path d="M270 180 L290 200 L330 160" fill="none" stroke="#3b82f6" stroke-width="3"/>
+  <rect x="180" y="280" width="240" height="40" rx="6" fill="rgba(124,58,237,0.2)" stroke="#7c3aed" stroke-width="1"/>
+  <text x="300" y="305" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Segoe UI,sans-serif" font-size="13">IA &amp; Fraude bancaire</text>
+  <text x="300" y="370" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-family="Segoe UI,sans-serif" font-size="14">Veille technologique</text>
+</svg>

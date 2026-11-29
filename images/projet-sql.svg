@@ -5,5 +5,5 @@
   <ellipse cx="300" cy="220" rx="80" ry="30" fill="none" stroke="#2563eb" stroke-width="2"/>
   <line x1="300" y1="250" x2="300" y2="280" stroke="#7c3aed" stroke-width="2"/>
   <ellipse cx="300" cy="300" rx="60" ry="22" fill="none" stroke="#7c3aed" stroke-width="2"/>
-  <text x="300" y="360" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-family="Segoe UI,sans-serif" font-size="16">Base de données SQL</text>
+  <text x="300" y="360" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-family="Segoe UI,sans-serif" font-size="16">Base de donnÃ©es SQL</text>
 </svg>

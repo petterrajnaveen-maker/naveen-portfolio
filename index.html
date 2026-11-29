@@ -3,56 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio de Naveen Petter Raj — Étudiant en BTS SIO option SLAM au Lycée Jean Vilar. Découvrez mes projets, compétences, stages et veille technologique.">
-    <meta name="keywords" content="BTS SIO, SLAM, développement web, portfolio, Naveen Petter Raj, Lycée Jean Vilar, HTML, CSS, JavaScript, SQL">
-    <meta name="author" content="Naveen Petter Raj">
-
-    <!-- Open Graph -->
-    <meta property="og:title" content="Naveen Petter Raj — Portfolio BTS SIO SLAM">
-    <meta property="og:description" content="Étudiant en BTS SIO option SLAM. Projets, compétences, stages et veille technologique.">
-    <meta property="og:type" content="website">
-    <meta property="og:locale" content="fr_FR">
-
-    <title>Naveen Petter Raj | Portfolio BTS SIO SLAM</title>
-
-    <!-- Favicon (remplacer par votre propre favicon.ico) -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>N</text></svg>">
-
-    <!-- Font Awesome — bibliothèque d'icônes (lien externe autorisé pour le design) -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-    <!-- Feuille de styles principale du portfolio -->
+    <title>Naveen Petter Raj — Portfolio BTS SIO SLAM</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <!-- ===== Début du menu de navigation ===== -->
+    <!-- ================= HEADER / NAVIGATION ================= -->
     <header class="header" id="header">
-        <nav class="nav container" aria-label="Navigation principale">
-            <!-- Logo — Modifier ici si besoin -->
-            <a href="#accueil" class="nav__logo">N<span class="nav__logo-accent">.</span>P.R</a>
+        <nav class="nav container">
+            <a href="#accueil" class="nav__logo">N.P.<span class="nav__logo-accent">R</span></a>
 
-            <!-- Liste des liens du menu -->
             <ul class="nav__menu" id="nav-menu">
-                <li><a href="#accueil" class="nav__link active"><i class="fa-solid fa-house" aria-hidden="true"></i> Accueil</a></li>
-                <li><a href="#apropos" class="nav__link"><i class="fa-solid fa-user" aria-hidden="true"></i> À propos</a></li>
-                <li><a href="#bts-sio" class="nav__link"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> BTS SIO</a></li>
-                <li><a href="#competences" class="nav__link"><i class="fa-solid fa-code" aria-hidden="true"></i> Compétences</a></li>
-                <li><a href="#realisations" class="nav__link"><i class="fa-solid fa-folder-open" aria-hidden="true"></i> Réalisations</a></li>
-                <li><a href="#stages" class="nav__link"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Stages</a></li>
-                <li><a href="#veille" class="nav__link"><i class="fa-solid fa-rss" aria-hidden="true"></i> Veille</a></li>
-                <li><a href="#contact" class="nav__link"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Contact</a></li>
+                <li><a href="#accueil" class="nav__link active"><i class="fa-solid fa-house"></i>Accueil</a></li>
+                <li><a href="#apropos" class="nav__link"><i class="fa-solid fa-user"></i>À propos</a></li>
+                <li><a href="#btssio" class="nav__link"><i class="fa-solid fa-graduation-cap"></i>BTS SIO</a></li>
+                <li><a href="#competences" class="nav__link"><i class="fa-solid fa-code"></i>Compétences</a></li>
+                <li><a href="#realisations" class="nav__link"><i class="fa-solid fa-folder-open"></i>Réalisations</a></li>
+                <li><a href="#stages" class="nav__link"><i class="fa-solid fa-briefcase"></i>Stages</a></li>
+                <li><a href="#veille" class="nav__link"><i class="fa-solid fa-radar"></i>Veille</a></li>
             </ul>
 
             <div class="nav__actions">
-                <!-- Bouton mode clair / sombre -->
-                <button class="theme-toggle" id="theme-toggle" aria-label="Changer le thème">
-                    <i class="fa-solid fa-sun theme-toggle__icon theme-toggle__icon--sun" aria-hidden="true"></i>
-                    <i class="fa-solid fa-moon theme-toggle__icon theme-toggle__icon--moon" aria-hidden="true"></i>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Changer de thème">
+                    <span class="theme-toggle__icon--moon">🌙</span>
+                    <span class="theme-toggle__icon--sun">☀️</span>
                 </button>
-
-                <!-- Menu burger (affiché uniquement sur mobile) -->
-                <button class="nav__burger" id="nav-burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-menu">
+                <button class="nav__burger" id="nav-burger" aria-label="Ouvrir le menu">
                     <span></span>
                     <span></span>
                     <span></span>
@@ -60,805 +36,427 @@
             </div>
         </nav>
     </header>
-    <!-- ===== Fin du menu de navigation ===== -->
 
     <main>
-
-        <!-- ===== Début de la section Accueil (Hero) ===== -->
-        <section class="hero section" id="accueil">
-            <div class="hero__container container">
+        <!-- ================= ACCUEIL ================= -->
+        <section class="hero" id="accueil">
+            <div class="container hero__container hero__container--no-photo">
                 <div class="hero__content fade-in">
-                    <!-- Modifier ici le texte d'accueil -->
-                    <p class="hero__greeting"><i class="fa-solid fa-hand-sparkles" aria-hidden="true"></i> Bonjour, je suis</p>
+                    <p class="hero__greeting">Lycée Jean Vilar • Plaisir • 2025–2027</p>
                     <h1 class="hero__title">Naveen Petter Raj</h1>
-                    <p class="hero__subtitle">Étudiant en BTS SIO option SLAM</p>
+                    <p class="hero__subtitle">Étudiant en BTS SIO — Option SLAM</p>
                     <p class="hero__description">
-                        Je développe mes compétences en programmation, bases de données et création de solutions numériques.
-                        Je recherche à progresser à travers des projets concrets, des stages et une veille technologique régulière.
+                        Étudiant en BTS SIO option SLAM au lycée Jean Vilar, je développe mes compétences en
+                        programmation, bases de données et développement d'applications. Je progresse à travers
+                        des projets concrets, des stages et une veille technologique régulière.
                     </p>
                     <div class="hero__buttons">
-                        <!-- Modifier ici le lien du bouton projets -->
-                        <a href="#realisations" class="btn btn--primary">
-                            <i class="fa-solid fa-folder-open" aria-hidden="true"></i> Voir mes projets
-                        </a>
-                        <!-- Modifier ici le chemin du CV -->
-                        <a href="documents/cv-naveen-petter-raj.pdf" class="btn btn--outline" target="_blank" rel="noopener noreferrer">
-                            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Télécharger mon CV
-                        </a>
-                    </div>
-                    <!-- Badges rapides sous les boutons -->
-                    <div class="hero__badges">
-                        <span class="hero__badge"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> BTS SIO SLAM</span>
-                        <span class="hero__badge"><i class="fa-solid fa-school" aria-hidden="true"></i> Lycée Jean Vilar</span>
-                        <span class="hero__badge"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Cybersécurité</span>
-                    </div>
-                </div>
-                <div class="hero__photo fade-in">
-                    <div class="hero__photo-frame">
-                        <!-- Changer ici l'image : remplacer .svg par .jpg quand votre photo est prête -->
-                        <img src="images/photo-profil.svg" alt="Photo de profil de Naveen Petter Raj" class="hero__img">
+                        <a href="#realisations" class="btn btn--primary">Découvrir mes réalisations</a>
+                        <a href="#apropos" class="btn btn--outline">Mon parcours</a>
                     </div>
                 </div>
             </div>
-            <div class="hero__scroll" aria-hidden="true">
-                <span>Défiler</span>
-                <div class="hero__scroll-line"></div>
-            </div>
-        </section>
-        <!-- ===== Fin de la section Accueil ===== -->
 
-        <!-- ===== Début de la section À propos ===== -->
-        <section class="section" id="apropos">
+            <a href="#apropos" class="hero__scroll">
+                <span>Défiler</span>
+                <span class="hero__scroll-line"></span>
+            </a>
+        </section>
+
+        <!-- ================= À PROPOS ================= -->
+        <section class="section section--alt" id="apropos">
             <div class="container">
                 <div class="section__header fade-in">
                     <span class="section__tag">Présentation</span>
-                    <h2 class="section__title">À propos de moi</h2>
+                    <h2 class="section__title">À propos</h2>
+                    <p class="section__subtitle">
+                        Mon parcours, mes objectifs en développement logiciel et mes qualités.
+                    </p>
                 </div>
 
-                <div class="about__grid">
-                    <div class="about__text fade-in">
+                <div class="about__grid fade-in">
+                    <div class="about__text">
                         <p>
-                            Je suis étudiant en <strong>BTS SIO option SLAM</strong> au Lycée Jean Vilar.
-                            Mon parcours a débuté avec un <strong>Bac STI2D option SIN</strong>, qui m'a permis
-                            de découvrir l'électronique, la programmation embarquée et la conception de systèmes.
+                            Je suis <strong>Naveen Petter Raj</strong>, étudiant en <strong>BTS SIO option SLAM</strong>
+                            (Solutions Logicielles et Applications Métiers) au <strong>lycée Jean Vilar à Plaisir</strong>.
                         </p>
                         <p>
-                            Aujourd'hui, je m'intéresse particulièrement au <strong>développement web</strong>,
-                            aux <strong>bases de données</strong>, aux <strong>systèmes et réseaux</strong>, ainsi qu'à la
-                            <strong>cybersécurité</strong>. J'aime comprendre comment les applications fonctionnent
-                            et comment construire des solutions utiles et bien structurées.
-                        </p>
-                        <p>
-                            Mon objectif professionnel est de devenir expert en cybersécurité. 
-                            Je souhaite contribuer à la protection des systèmes d'information et approfondir mes compétences grâce aux stages, à l'alternance et à une formation continue.
+                            Passionné par le développement web et logiciel, je conçois des applications structurées
+                            (PHP, SQL, HTML/CSS, JavaScript, Python) et j'accorde une attention particulière à la
+                            qualité du code et à la sécurité.
                         </p>
 
+                      <div class="about__cv">
+                        <a href="documents/cv-naveen-petter-raj.pdf" class="btn btn--primary btn--small" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-solid fa-file-pdf"></i> Ouvrir mon CV (PDF)
+                         </a>
+                     </div>
+
                         <div class="about__qualities">
-                            <h3>Mes qualités</h3>
+                            <h3>Qualités</h3>
                             <ul class="qualities-list">
-                                <li>Sérieux</li>
-                                <li>Curiosité</li>
-                                <li>Autonomie</li>
+                                <li>Rigueur</li>
+                                <li>Persévérance</li>
                                 <li>Esprit d'équipe</li>
-                                <li>Envie d'apprendre</li>
+                                <li>Curiosité technique</li>
+                                <li>Sens de l'organisation</li>
                             </ul>
                         </div>
                     </div>
 
-                    <!-- Frise chronologique -->
-                    <div class="timeline fade-in">
-                        <h3 class="timeline__title">Mon parcours</h3>
+                    <div class="timeline">
+                        <h3 class="timeline__title">Parcours</h3>
+
                         <div class="timeline__item">
-                            <div class="timeline__dot"></div>
+                            <span class="timeline__dot"></span>
+                            <span class="timeline__date">2025 — 2027</span>
                             <div class="timeline__content">
-                                <span class="timeline__date">2022 — 2024</span>
-                                <h4>Bac STI2D option SIN</h4>
-                                <p>Découverte de l'électronique, de la programmation et de la conception de systèmes.</p>
+                                <h4>BTS SIO — Option SLAM</h4>
+                                <p>Lycée Jean Vilar, Plaisir (78) — Développement d'applications et bases de données.</p>
                             </div>
                         </div>
+
                         <div class="timeline__item">
-                            <div class="timeline__dot"></div>
+                            <span class="timeline__dot"></span>
+                            <span class="timeline__date">Mai — Juin 2026</span>
                             <div class="timeline__content">
-                                <span class="timeline__date">Mai — Juin 2026</span>
-                                <h4>Entrée en BTS SIO</h4>
-                                <p>Formation en Services Informatiques aux Organisations au Lycée Jean Vilar.</p>
+                                <h4>Stage de 1re année — Your Next Car</h4>
+                                <p>Supports numériques, communication digitale et base de données MySQL.</p>
                             </div>
                         </div>
+
                         <div class="timeline__item">
-                            <div class="timeline__dot"></div>
+                            <span class="timeline__dot"></span>
+                            <span class="timeline__date">2025</span>
                             <div class="timeline__content">
-                                <span class="timeline__date">2025 — 2027</span>
-                                <h4>Option SLAM</h4>
-                                <p>Spécialisation en Solutions Logicielles et Applications Métier.</p>
-                            </div>
-                        </div>
-                        <div class="timeline__item">
-                            <div class="timeline__dot"></div>
-                            <div class="timeline__content">
-                                <span class="timeline__date">Mai — Juin 2026</span>
-                                <h4>Stages en entreprise</h4>
-                                <p>Découverte du monde professionnel et mise en pratique des compétences acquises.</p>
-                            </div>
-                        </div>
-                        <div class="timeline__item">
-                            <div class="timeline__dot"></div>
-                            <div class="timeline__content">
-                                <span class="timeline__date">2026 — …</span>
-                                <h4>Projets futurs</h4>
-                                <p>Poursuite en alternance et développement de projets professionnels.</p>
+                                <h4>Baccalauréat &amp; BAFA</h4>
+                                <p>Obtention du baccalauréat et du brevet d'aptitude aux fonctions d'animateur.</p>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-        <!-- ===== Fin de la section À propos ===== -->
 
-        <!-- ===== Début de la section BTS SIO ===== -->
-        <section class="section section--alt" id="bts-sio">
+        <!-- ================= BTS SIO ================= -->
+        <section class="section" id="btssio">
             <div class="container">
                 <div class="section__header fade-in">
                     <span class="section__tag">Formation</span>
                     <h2 class="section__title">Le BTS SIO</h2>
                     <p class="section__subtitle">
-                        Le Brevet de Technicien Supérieur Services Informatiques aux Organisations forme
-                        des techniciens capables de concevoir, développer et maintenir des solutions informatiques
-                        adaptées aux besoins des entreprises.
+                        Brevet de Technicien Supérieur — Services Informatiques aux Organisations.
                     </p>
                 </div>
 
-                <!-- Cartes SISR / SLAM -->
                 <div class="bts__options fade-in">
-                    <div class="card card--option">
-                        <div class="card__icon">SISR</div>
-                        <h3>SISR</h3>
+                    <div class="card">
+                        <h3>Option SISR</h3>
                         <p class="card__subtitle">Solutions d'Infrastructure, Systèmes et Réseaux</p>
-                        <p>Installation, administration et sécurisation des infrastructures informatiques, réseaux et systèmes.</p>
+                        <p>
+                            Administration des systèmes, gestion des réseaux, virtualisation et maintien en
+                            condition opérationnelle des infrastructures informatiques.
+                        </p>
                     </div>
-                    <div class="card card--option card--highlight">
-                        <div class="card__badge">Mon option</div>
-                        <div class="card__icon">SLAM</div>
-                        <h3>SLAM</h3>
-                        <p class="card__subtitle">Solutions Logicielles et Applications Métier</p>
-                        <p>Conception, développement et maintenance d'applications et de bases de données pour répondre aux besoins métier.</p>
+
+                    <div class="card card--highlight">
+                        <span class="card__badge">Mon option</span>
+                        <h3>Option SLAM</h3>
+                        <p class="card__subtitle">Solutions Logicielles et Applications Métiers</p>
+                        <p>
+                            Conception, développement et maintenance d'applications web et logicielles,
+                            gestion de bases de données et cybersécurité applicative.
+                        </p>
                     </div>
                 </div>
 
-                <!-- Domaines principaux -->
-                <div class="bts__domains fade-in">
-                    <h3 class="bts__domains-title">Principaux domaines abordés</h3>
-                    <div class="domains-grid">
-                        <div class="domain-card">
-                            <span class="domain-card__icon" aria-hidden="true"><i class="fa-solid fa-laptop-code"></i></span>
-                            <h4>Développement d'applications</h4>
-                            <p>Création de logiciels et d'applications web adaptées aux besoins des utilisateurs.</p>
-                        </div>
-                        <div class="domain-card">
-                            <span class="domain-card__icon" aria-hidden="true"><i class="fa-solid fa-database"></i></span>
-                            <h4>Bases de données</h4>
-                            <p>Modélisation, création et interrogation de bases de données relationnelles.</p>
-                        </div>
-                        <div class="domain-card">
-                            <span class="domain-card__icon" aria-hidden="true"><i class="fa-solid fa-shield-halved"></i></span>
-                            <h4>Cybersécurité</h4>
-                            <p>Protection des systèmes, des données et sensibilisation aux bonnes pratiques.</p>
-                        </div>
-                        <div class="domain-card">
-                            <span class="domain-card__icon" aria-hidden="true"><i class="fa-solid fa-screwdriver-wrench"></i></span>
-                            <h4>Support informatique</h4>
-                            <p>Assistance aux utilisateurs et résolution de problèmes techniques.</p>
-                        </div>
-                        <div class="domain-card">
-                            <span class="domain-card__icon" aria-hidden="true"><i class="fa-solid fa-network-wired"></i></span>
-                            <h4>Systèmes et réseaux</h4>
-                            <p>Compréhension des infrastructures, protocoles et architectures réseau.</p>
-                        </div>
-                        <div class="domain-card">
-                            <span class="domain-card__icon" aria-hidden="true"><i class="fa-solid fa-list-check"></i></span>
-                            <h4>Gestion de projet</h4>
-                            <p>Organisation, planification et suivi de projets informatiques en équipe.</p>
-                        </div>
+                <h3 class="bts__domains-title fade-in">Blocs de compétences</h3>
+                <div class="domains-grid fade-in">
+                    <div class="domain-card">
+                        <span class="domain-card__icon"><i class="fa-solid fa-server"></i></span>
+                        <h4>Support et mise à disposition</h4>
+                        <p>Gestion du patrimoine informatique, incidents et assistance aux utilisateurs.</p>
                     </div>
-                </div>
-
-                <!-- Modifier ici le lien vers le BTS SIO du lycée -->
-                <div class="bts__link fade-in">
-                    <a href="https://lyc-vilar-plaisir.ac-versailles.fr/formations/bts-sio/" class="btn btn--primary btn--modern" target="_blank" rel="noopener noreferrer">
-                        <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
-                        Découvrir le BTS SIO au lycée Jean Vilar
-                        <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                    </a>
+                    <div class="domain-card">
+                        <span class="domain-card__icon"><i class="fa-solid fa-laptop-code"></i></span>
+                        <h4>Conception et développement</h4>
+                        <p>Analyse des besoins, modélisation de données, développement et tests d'applications.</p>
+                    </div>
+                    <div class="domain-card">
+                        <span class="domain-card__icon"><i class="fa-solid fa-shield-halved"></i></span>
+                        <h4>Cybersécurité</h4>
+                        <p>Protection des données, authentification, requêtes préparées et bonnes pratiques.</p>
+                    </div>
                 </div>
             </div>
         </section>
-        <!-- ===== Fin de la section BTS SIO ===== -->
 
-        <!-- ===== Début de la section Compétences ===== -->
-        <section class="section" id="competences">
+        <!-- ================= COMPÉTENCES ================= -->
+        <section class="section section--alt" id="competences">
             <div class="container">
                 <div class="section__header fade-in">
                     <span class="section__tag">Savoir-faire</span>
                     <h2 class="section__title">Compétences</h2>
                     <p class="section__subtitle">
-                        Compétences acquises en formation et à travers mes projets personnels et scolaires.
+                        Technologies et outils utilisés en formation, en projet et en stage.
                     </p>
                 </div>
 
                 <div class="skills-grid fade-in">
                     <div class="skill-card">
-                        <div class="skill-card__icon">HTML</div>
-                        <h3>HTML</h3>
+                        <h3>HTML5 / CSS3</h3>
                         <span class="skill-card__level skill-card__level--intermediate">Intermédiaire</span>
                     </div>
                     <div class="skill-card">
-                        <div class="skill-card__icon">CSS</div>
-                        <h3>CSS</h3>
+                        <h3>PHP (PDO / MVC)</h3>
                         <span class="skill-card__level skill-card__level--intermediate">Intermédiaire</span>
                     </div>
                     <div class="skill-card">
-                        <div class="skill-card__icon">JS</div>
+                        <h3>SQL / MySQL</h3>
+                        <span class="skill-card__level skill-card__level--intermediate">Intermédiaire</span>
+                    </div>
+                    <div class="skill-card">
                         <h3>JavaScript</h3>
-                        <span class="skill-card__level skill-card__level--learning">En cours d'apprentissage</span>
+                        <span class="skill-card__level skill-card__level--learning">En cours</span>
                     </div>
                     <div class="skill-card">
-                        <div class="skill-card__icon">SQL</div>
-                        <h3>SQL</h3>
-                        <span class="skill-card__level skill-card__level--intermediate">Intermédiaire</span>
+                        <h3>Python</h3>
+                        <span class="skill-card__level skill-card__level--learning">En cours</span>
                     </div>
                     <div class="skill-card">
-                        <div class="skill-card__icon">BDD</div>
-                        <h3>Modélisation BDD</h3>
-                        <span class="skill-card__level skill-card__level--learning">En cours d'apprentissage</span>
+                        <h3>Symfony / Twig</h3>
+                        <span class="skill-card__level skill-card__level--learning">En cours</span>
                     </div>
                     <div class="skill-card">
-                        <div class="skill-card__icon">Win</div>
-                        <h3>Windows</h3>
-                        <span class="skill-card__level skill-card__level--intermediate">Intermédiaire</span>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-card__icon">NET</div>
-                        <h3>Réseaux</h3>
-                        <span class="skill-card__level skill-card__level--learning">En cours d'apprentissage</span>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-card__icon">Git</div>
                         <h3>Git / GitHub</h3>
-                        <span class="skill-card__level skill-card__level--learning">En cours d'apprentissage</span>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-card__icon">VS</div>
-                        <h3>Visual Studio Code</h3>
                         <span class="skill-card__level skill-card__level--intermediate">Intermédiaire</span>
                     </div>
                     <div class="skill-card">
-                        <div class="skill-card__icon">SF</div>
-                        <h3>Symfony</h3>
-                        <span class="skill-card__level skill-card__level--beginner">Débutant</span>
+                        <h3>VS Code / Cursor</h3>
+                        <span class="skill-card__level skill-card__level--intermediate">Intermédiaire</span>
                     </div>
-                    <div class="skill-card">
-                        <div class="skill-card__icon">PHP</div>
-                        <h3>PHP</h3>
-                        <span class="skill-card__level skill-card__level--beginner">Débutant</span>
-                    </div>
-                </div>
-
-                <!-- Légende des niveaux -->
-                <div class="skills-legend fade-in">
-                    <span class="skill-card__level skill-card__level--beginner">Débutant</span>
-                    <span class="skill-card__level skill-card__level--learning">En cours d'apprentissage</span>
-                    <span class="skill-card__level skill-card__level--intermediate">Intermédiaire</span>
-                    <span class="skill-card__level skill-card__level--advanced">À approfondir</span>
                 </div>
             </div>
         </section>
-        <!-- ===== Fin de la section Compétences ===== -->
 
-        <!-- ===== Début de la section Réalisations ===== -->
-        <section class="section section--alt" id="realisations">
+        <!-- ================= RÉALISATIONS ================= -->
+        <section class="section" id="realisations">
             <div class="container">
                 <div class="section__header fade-in">
                     <span class="section__tag">Projets</span>
-                    <!-- Modifier ici le titre de la section -->
-                    <h2 class="section__title">Mes réalisations</h2>
-                    <!-- Modifier ici le texte d'introduction -->
+                    <h2 class="section__title">Réalisations</h2>
                     <p class="section__subtitle">
-                        Cette section sera complétée au fur et à mesure de mes projets réalisés durant mon BTS SIO.
+                        Principaux projets développés dans le cadre du BTS SIO SLAM.
                     </p>
                 </div>
 
-                <!-- Grille de cartes vides — à remplir quand vos projets seront prêts -->
-                <div class="projects-grid projects-grid--empty fade-in">
-
-                    <!-- Carte projet vide 1 — Dupliquer ce bloc pour ajouter un projet -->
-                    <article class="project-card project-card--empty">
-                        <div class="project-card__empty-icon">
-                            <i class="fa-solid fa-code" aria-hidden="true"></i>
+                <div class="projects-grid fade-in">
+                    <article class="project-card">
+                        <div class="project-card__image">
+                            <img src="assets/projet-portfolio.jpg" alt="Aperçu du portfolio">
                         </div>
                         <div class="project-card__body">
-                            <span class="project-card__coming">Projet à venir</span>
-                            <p>Espace réservé pour un futur projet scolaire ou personnel.</p>
+                            <h3>Portfolio BTS SIO</h3>
+                            <p>Site personnel présentant mon parcours, mes compétences, mes stages et ma veille.</p>
+                            <div class="project-card__tags">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                            </div>
                         </div>
                     </article>
 
-                    <!-- Carte projet vide 2 -->
-                    <article class="project-card project-card--empty">
-                        <div class="project-card__empty-icon">
-                            <i class="fa-solid fa-database" aria-hidden="true"></i>
+                    <article class="project-card">
+                        <div class="project-card__image">
+                            <img src="assets/projet-web-mvc.jpg" alt="Application web PHP MVC">
                         </div>
                         <div class="project-card__body">
-                            <span class="project-card__coming">Projet à venir</span>
-                            <p>Espace réservé pour un futur projet scolaire ou personnel.</p>
+                            <h3>Application Web MVC</h3>
+                            <p>Gestion de données avec authentification, architecture MVC et requêtes PDO sécurisées.</p>
+                            <div class="project-card__tags">
+                                <span>PHP</span>
+                                <span>MySQL</span>
+                                <span>PDO</span>
+                            </div>
                         </div>
                     </article>
-
-                    <!-- Carte projet vide 3 -->
-                    <article class="project-card project-card--empty">
-                        <div class="project-card__empty-icon">
-                            <i class="fa-solid fa-laptop-code" aria-hidden="true"></i>
-                        </div>
-                        <div class="project-card__body">
-                            <span class="project-card__coming">Projet à venir</span>
-                            <p>Espace réservé pour un futur projet scolaire ou personnel.</p>
-                        </div>
-                    </article>
-
                 </div>
             </div>
         </section>
-        <!-- ===== Fin de la section Réalisations ===== -->
 
-        <!-- ===== Début de la section Stages ===== -->
-        <!-- ===== Début de la section Stages ===== -->
-<section class="section" id="stages">
-    <div class="container">
-
-        <!-- Titre principal de la section -->
-        <div class="section__header fade-in">
-            <span class="section__tag">Expérience professionnelle</span>
-            <h2 class="section__title">Mon stage</h2>
-            <p class="section__subtitle">
-                Une expérience professionnelle réalisée dans le cadre de mon BTS SIO.
-            </p>
-        </div>
-
-        <div class="stages-grid fade-in">
-
-            <!-- ===== Début du stage Your Next Car ===== -->
-            <article class="stage-card">
-
-                <div class="stage-card__header">
-                    <!-- Modifier ici le nom de l'entreprise ou du stage -->
-                    <h3>Stage informatique — Your Next Car</h3>
-
-                    <!-- Modifier ici la durée et la période -->
-                    <span class="stage-card__period">
-                        6 semaines — Mai à juin 2026
-                    </span>
+        <!-- ================= STAGES (sans cases, détaillé et aéré) ================= -->
+        <section class="section section--alt" id="stages">
+            <div class="container">
+                <div class="section__header fade-in">
+                    <span class="section__tag">Expérience</span>
+                    <h2 class="section__title">Stage</h2>
+                    <p class="section__subtitle">
+                        1re année BTS SIO SLAM — Your Next Car (Champhol) • Mai–juin 2026 (6 semaines).
+                    </p>
                 </div>
 
-                <div class="stage-card__body">
+                <div class="stage-libre fade-in">
+                    <div class="stage-libre__top">
+                        <div>
+                            <h3>Your Next Car — Champhol</h3>
+                            <p class="stage-libre__meta">Mai à juin 2026 • Durée : 6 semaines • Achat, vente et financement auto (leasing)</p>
+                        </div>
+                        <a
+                            href="https://www.bing.com/search?pglt=43&q=yournextcar+champhol+fiche+etablissement&cvid=d211083864af41e68ea1acc0fd9ac833&gs_lcrp=EgRlZGdlKgYIARBFGDsyCQgAEEUYOxj5BzIGCAEQRRg7MgYIAhBFGDkyBggDEAAYQDIGCAQQABhAMgYIBRAAGEAyBggGEAAYQDIGCAcQRRg8MgYICBBFGDzSAQg2NDIzajBqN6gCALACAA&FORM=ANNTA1&ucpdpc=UCPD&adppc=EDGEINJP&PC=HCTS#&shtp=GetUrl&shid=5a14fe37-6ae4-4dc0-ace1-f6ac368b4fd4"
+                            class="btn btn--primary btn--small"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Fiche établissement
+                        </a>
+                    </div>
 
-                    <!-- Présentation générale du stage -->
-                    <p>
-                        Stage réalisé au sein de <strong>Your Next Car</strong>,
-                        une entreprise spécialisée dans l’achat, la vente et le
-                        financement de véhicules. Durant cette période, j’ai participé
-                        à plusieurs missions liées à l’optimisation numérique,
-                        à la gestion de données et à la communication digitale
-                        de l’entreprise.
-                    </p>
+                    <div class="stage-libre__block">
+                        <h4>Entreprise &amp; contexte</h4>
+                        <p>
+                            <strong>Your Next Car</strong> est une entreprise spécialisée dans l'achat, la vente et le financement
+                            de véhicules (notamment autour du leasing). Durant ce stage de 6 semaines en première année de BTS SIO
+                            option SLAM, j'ai répondu à des besoins concrets de communication numérique et de gestion de données,
+                            en échangeant régulièrement avec mon tuteur.
+                        </p>
+                    </div>
 
-                    <!-- Missions principales -->
-                    <div class="stage-card__detail">
-                        <h4>Missions principales</h4>
-
+                    <div class="stage-libre__block">
+                        <h4>Ce que j'ai réalisé</h4>
                         <ul>
                             <li>
-                                Analyse des besoins de l’entreprise et proposition
-                                de solutions numériques adaptées.
+                                <strong>Vidéo promotionnelle sur le leasing intelligent :</strong> rédaction et structuration du script,
+                                vérification de la cohérence des exemples chiffrés et calculs, génération de la voix off avec ElevenLabs
+                                puis montage complet sous CapCut.
                             </li>
-
                             <li>
-                                Conception d’une vidéo publicitaire expliquant
-                                le concept de leasing intelligent.
+                                <strong>Modèle vidéo réutilisable :</strong> conception d'un template structuré permettant à l'entreprise
+                                de produire rapidement de futures vidéos sur le même format.
                             </li>
-
                             <li>
-                                Rédaction du script et vérification des calculs
-                                présentés dans la vidéo.
+                                <strong>Supports de communication et avis clients :</strong> création de visuels pour les réseaux sociaux
+                                sur Canva et réalisation d'une affiche intégrant un QR Code renvoyant vers les avis Google.
                             </li>
-
                             <li>
-                                Création d’une voix off avec ElevenLabs.
+                                <strong>Base de données MySQL :</strong> analyse des besoins, création et structuration des tables
+                                relationnelles sous MySQL et rédaction de requêtes SQL pour exploiter et vérifier les données.
                             </li>
-
                             <li>
-                                Montage, synchronisation et animation de la vidéo
-                                sur CapCut.
-                            </li>
-
-                            <li>
-                                Création de visuels, miniatures et supports de
-                                communication pour les réseaux sociaux.
-                            </li>
-
-                            <li>
-                                Réalisation d’une affiche permettant aux clients
-                                de laisser un avis Google grâce à un QR Code.
-                            </li>
-
-                            <li>
-                                Conception d’un modèle de vidéo réutilisable pour
-                                présenter les futurs véhicules.
-                            </li>
-
-                            <li>
-                                Création et organisation d’une base de données MySQL.
-                            </li>
-
-                            <li>
-                                Réalisation de requêtes SQL permettant d’ajouter,
-                                rechercher, modifier et supprimer des données.
-                            </li>
-
-                            <li>
-                                Présentation des différentes versions des réalisations
-                                au responsable et application des corrections demandées.
+                                <strong>Suivi et validation :</strong> présentation des livrables au responsable, prise en compte de ses
+                                retours et ajustements jusqu'à validation.
                             </li>
                         </ul>
                     </div>
 
-                    <!-- Outils utilisés -->
-                    <div class="stage-card__detail">
+                    <div class="stage-libre__block">
                         <h4>Outils utilisés</h4>
-
-                        <div class="stage-card__tags">
-                            <span>MySQL</span>
-                            <span>SQL</span>
-                            <span>Visual Studio Code</span>
-                            <span>CapCut</span>
-                            <span>ElevenLabs</span>
-                            <span>ChatGPT</span>
-                            <span>Intelligence artificielle</span>
-                            <span>Canva</span>
-                            <span>Microsoft Office</span>
-                            <span>Microsoft Teams</span>
-                        </div>
+                        <p class="stage-libre__inline-list">
+                            MySQL • SQL • Visual Studio Code • CapCut • ElevenLabs • Canva • Microsoft Office • Teams
+                        </p>
                     </div>
 
-                    <!-- Compétences développées -->
-                    <div class="stage-card__detail">
-                        <h4>Compétences développées</h4>
-
+                    <div class="stage-libre__block">
+                        <h4>Apports pour le BTS SIO SLAM</h4>
                         <p>
-                            Analyse d’un besoin professionnel, gestion de bases de
-                            données, utilisation du langage SQL, création de contenus
-                            numériques, résolution de problèmes techniques,
-                            organisation d’un projet, autonomie, communication
-                            professionnelle et prise en compte des retours du responsable.
+                            Ce stage m'a permis de mettre en pratique la modélisation et l'interrogation d'une base MySQL,
+                            de comprendre les attentes réelles d'une entreprise, de structurer mes livrables et de gagner en autonomie.
                         </p>
                     </div>
-
-                    <!--
-                        Quand ton rapport sera prêt :
-                        1. Place le PDF dans le dossier documents.
-                        2. Remplace # par le chemin du fichier.
-                        Exemple :
-                        documents/rapport-stage-your-next-car.pdf
-                    -->
-                    <a
-                        href="#"
-                        class="btn btn--small btn--primary"
-                        aria-disabled="true"
-                        onclick="return false;"
-                    >
-                        <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
-                        Rapport de stage bientôt disponible
-                    </a>
-
                 </div>
-            </article>
-            <!-- ===== Fin du stage Your Next Car ===== -->
+            </div>
+        </section>
 
-        </div>
-    </div>
-</section>
-<!-- ===== Fin de la section Stages ===== -->
-        <!-- ===== Fin de la section Stages ===== -->
-
-        <!-- ===== Début de la section Veille Technologique ===== -->
-        <section class="section section--alt" id="veille">
+        <!-- ================= VEILLE TECHNOLOGIQUE ================= -->
+        <section class="section" id="veille">
             <div class="container">
                 <div class="section__header fade-in">
-                    <span class="section__tag">Veille</span>
+                    <span class="section__tag">Actualité</span>
                     <h2 class="section__title">Veille technologique</h2>
-                </div>
-
-                <!-- Modifier ici l'introduction de la veille -->
-                <div class="veille-intro fade-in">
-                    <p>
-                        La <strong>veille technologique</strong> consiste à surveiller, collecter et analyser régulièrement
-                        les informations liées aux évolutions du secteur informatique. En tant qu'étudiant en BTS SIO,
-                        cette démarche me permet de rester informé des nouvelles technologies, des enjeux de cybersécurité
-                        et des tendances qui impactent directement le métier de développeur et technicien informatique.
+                    <p class="section__subtitle">
+                        Suivi des évolutions liées à la cybersécurité et à l'intelligence artificielle.
                     </p>
                 </div>
 
-                <!-- Modifier ici le sujet principal de veille -->
                 <div class="veille-topic fade-in">
-                    <h3><i class="fa-solid fa-robot" aria-hidden="true"></i> Sujet principal : L'impact de l'IA générative sur le contournement des sécurités bancaires</h3>
+                    <h3>Problématique</h3>
                     <p class="veille-problematique">
-                        <strong>Problématique :</strong>
-                        Comment l'intelligence artificielle générative permet-elle de contourner les dispositifs
-                        de sécurité bancaires, et comment les institutions financières s'adaptent-elles pour contrer ces nouvelles menaces ?
+                        L'impact de l'IA générative sur le contournement des sécurités bancaires.
                     </p>
                 </div>
 
-                <!-- Section : Pourquoi ce sujet ? -->
-                <div class="veille-why fade-in">
-                    <h3><i class="fa-solid fa-circle-question" aria-hidden="true"></i> Pourquoi ce sujet ?</h3>
-                    <ul class="veille-why-list">
-                        <li><i class="fa-solid fa-check" aria-hidden="true"></i> L'IA générative évolue très rapidement.</li>
-                        <li><i class="fa-solid fa-check" aria-hidden="true"></i> Les cyberattaques bancaires deviennent plus sophistiquées.</li>
-                        <li><i class="fa-solid fa-check" aria-hidden="true"></i> Les banques utilisent aussi l'IA pour détecter les fraudes.</li>
-                        <li><i class="fa-solid fa-check" aria-hidden="true"></i> Ce sujet est directement lié à la cybersécurité.</li>
-                    </ul>
-                </div>
-
-                <!-- Outils de veille utilisés -->
                 <div class="veille-tools fade-in">
-                    <h3><i class="fa-solid fa-toolbox" aria-hidden="true"></i> Outils de veille utilisés</h3>
+                    <h3>Outils de veille</h3>
                     <div class="veille-tools-grid">
-                        <div class="veille-tool"><i class="fa-brands fa-google" aria-hidden="true"></i> Google Alertes</div>
-                        <div class="veille-tool"><i class="fa-solid fa-rss" aria-hidden="true"></i> Flux RSS</div>
-                        <div class="veille-tool"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn</div>
-                        <div class="veille-tool"><i class="fa-solid fa-globe" aria-hidden="true"></i> Sites spécialisés</div>
-                        <div class="veille-tool"><i class="fa-solid fa-sitemap" aria-hidden="true"></i> Pearltrees</div>
+                        <span class="veille-tool">Pearltrees</span>
+                        <span class="veille-tool">Google Alertes</span>
+                        <span class="veille-tool">CERT-FR / ANSSI</span>
+                        <span class="veille-tool">Flux RSS spécialisés</span>
                     </div>
                 </div>
 
-                <!-- Cartes articles — Modifier ici les articles analysés -->
-                <div class="veille-articles fade-in">
-                    <h3><i class="fa-solid fa-newspaper" aria-hidden="true"></i> Articles analysés</h3>
-                    <div class="articles-grid">
-
-                        <article class="article-card">
-                            <div class="article-card__image">
-                                <!-- Changer ici l'image de l'article -->
-                                <img src="images/veille-ia.svg" alt="Illustration IA générative et sécurité bancaire">
-                            </div>
-                            <div class="article-card__body">
-                                <span class="article-card__date">Janvier 2025</span>
-                                <h4>L'IA générative au service de nouvelles arnaques bancaires</h4>
-                                <p class="article-card__source">Source : Journal du Net</p>
-                                <p class="article-card__summary">
-                                    Les cybercriminels exploitent l'IA générative pour produire des e-mails, messages
-                                    et contenus visuels de plus en plus crédibles, contournant les filtres anti-phishing traditionnels.
-                                </p>
-                                <p class="article-card__analysis">
-                                    <strong>Mon analyse :</strong> L'IA générative rend les arnaques plus difficiles à repérer
-                                    pour les utilisateurs. Les banques doivent renforcer la sensibilisation et combiner plusieurs
-                                    niveaux de vérification d'identité.
-                                </p>
-                                <!-- Modifier ici le lien de l'article -->
-                                <a href="https://www.journaldunet.com/" class="article-card__link" target="_blank" rel="noopener noreferrer">Lire l'article <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-                            </div>
-                        </article>
-
-                        <article class="article-card">
-                            <div class="article-card__body">
-                                <span class="article-card__date">Décembre 2024</span>
-                                <h4>Deepfakes vocaux : une menace pour l'authentification bancaire</h4>
-                                <p class="article-card__source">Source : Le Monde Informatique</p>
-                                <p class="article-card__summary">
-                                    L'IA générative permet de cloner des voix humaines en quelques secondes,
-                                    mettant en danger les systèmes d'authentification vocale utilisés par certaines banques.
-                                </p>
-                                <p class="article-card__analysis">
-                                    <strong>Mon analyse :</strong> Ce type d'attaque montre les limites d'une authentification
-                                    basée sur un seul facteur. La biométrie vocale doit être combinée avec d'autres méthodes
-                                    de vérification pour rester fiable.
-                                </p>
-                                <a href="https://www.lemondeinformatique.fr/" class="article-card__link" target="_blank" rel="noopener noreferrer">Lire l'article <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-                            </div>
-                        </article>
-
-                        <article class="article-card">
-                            <div class="article-card__body">
-                                <span class="article-card__date">Novembre 2024</span>
-                                <h4>Comment les banques utilisent l'IA pour contrer les fraudes génératives</h4>
-                                <p class="article-card__source">Source : CNIL / Actualités CNIL</p>
-                                <p class="article-card__summary">
-                                    Les institutions financières déploient des systèmes d'IA capables de détecter
-                                    les contenus générés artificiellement et les comportements transactionnels anormaux.
-                                </p>
-                                <p class="article-card__analysis">
-                                    <strong>Mon analyse :</strong> C'est une course permanente entre attaquants et défenseurs.
-                                    L'IA est à la fois le problème et une partie de la solution. La réglementation,
-                                    comme l'AI Act, encadre aussi ces usages.
-                                </p>
-                                <a href="https://www.cnil.fr/" class="article-card__link" target="_blank" rel="noopener noreferrer">Lire l'article <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-                            </div>
-                        </article>
-
-                    </div>
-                </div>
-
-                <!-- Synthèse personnelle — Modifier ici votre synthèse -->
-                <div class="veille-synthesis fade-in">
-                    <h3><i class="fa-solid fa-lightbulb" aria-hidden="true"></i> Synthèse personnelle</h3>
-                    <p>
-                        L'IA générative transforme profondément le paysage de la cybersécurité bancaire.
-                        Elle permet aux fraudeurs de créer des contenus de plus en plus réalistes — e-mails,
-                        messages, voix clonées — qui contournent les protections habituelles.
+                <!-- Espace interactif Pearltrees -->
+                <div class="veille-tools fade-in">
+                    <h3>Ma collection Pearltrees (interactive)</h3>
+                    <p style="color: var(--color-text-muted); margin-bottom: 1rem; font-size: 0.92rem;">
+                        Naviguez directement dans mes ressources et articles classés sur Pearltrees :
                     </p>
-                    <p>
-                        En parallèle, les banques investissent dans des systèmes d'IA pour détecter ces nouvelles
-                        formes d'attaque. Cette veille m'a sensibilisé à l'importance de concevoir des applications
-                        sécurisées et de rester constamment informé des évolutions technologiques.
-                    </p>
-                </div>
-
-                <!-- Chronologie des découvertes -->
-                <div class="veille-chrono fade-in">
-                    <h3><i class="fa-solid fa-clock-rotate-left" aria-hidden="true"></i> Chronologie de mes découvertes</h3>
-                    <div class="chrono-list">
-                        <div class="chrono-item">
-                            <span class="chrono-item__date">Sept. 2024</span>
-                            <p>Début de la veille sur l'IA générative et la cybersécurité bancaire</p>
-                        </div>
-                        <div class="chrono-item">
-                            <span class="chrono-item__date">Oct. 2024</span>
-                            <p>Découverte des arnaques par phishing amélioré grâce à l'IA</p>
-                        </div>
-                        <div class="chrono-item">
-                            <span class="chrono-item__date">Nov. 2024</span>
-                            <p>Prise de conscience des risques liés aux deepfakes vocaux</p>
-                        </div>
-                        <div class="chrono-item">
-                            <span class="chrono-item__date">Jan. 2025</span>
-                            <p>Analyse des contre-mesures déployées par le secteur bancaire</p>
-                        </div>
+                    <div style="width: 100%; border-radius: 12px; overflow: hidden; border: 1px solid var(--color-border); background: #fff;">
+                        <iframe
+                            src="https://www.pearltrees.com/ton-compte?embed=2"
+                            width="100%"
+                            height="520"
+                            style="border: 0; display: block;"
+                            allowtransparency="true"
+                            loading="lazy"
+                            title="Veille technologique Pearltrees"
+                        ></iframe>
                     </div>
-                </div>
-
-                <!-- ===== Intégration Pearltrees ===== -->
-                <div class="veille-pearltrees fade-in">
-                    <div class="pearltrees-section">
-                        <h3><i class="fa-solid fa-sitemap" aria-hidden="true"></i> Ma veille technologique sur Pearltrees</h3>
-                        <p class="pearltrees-description">
-                            Retrouvez ci-dessous ma collection de ressources, articles et sources consultés
-                            dans le cadre de ma veille sur l'IA générative et la cybersécurité bancaire.
-                        </p>
-                        <!-- Intégration Pearltrees — Ne pas modifier l'URL sans mettre à jour votre compte -->
-                        <div class="pearltrees-embed">
-                            <iframe src="https://www.pearltrees.com/naveenpr?embed=2&d=202605161923" width="100%" height="700" style="border:none;border-radius:12px;" allowtransparency="true" title="Ma veille technologique Pearltrees"></iframe>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!-- ===== Fin de la section Veille Technologique ===== -->
-
-        <!-- ===== Début de la section CV ===== -->
-        <section class="section" id="cv">
-            <div class="container">
-                <div class="section__header fade-in">
-                    <span class="section__tag">Curriculum Vitae</span>
-                    <h2 class="section__title">Mon CV</h2>
-                </div>
-
-                <div class="cv-section fade-in">
-                    <div class="cv-preview">
-                        <div class="cv-preview__frame">
-                            <!-- Aperçu du CV — Modifier ici le chemin du PDF -->
-                            <iframe src="documents/cv-naveen-petter-raj.pdf" title="Aperçu du CV de Naveen Petter Raj" class="cv-preview__iframe"></iframe>
-                            <div class="cv-preview__fallback">
-                                <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
-                                <p>Aperçu du CV non disponible</p>
-                                <p class="cv-preview__hint">Placez votre fichier PDF dans <code>cv-naveen-petter-raj.pdf</code></p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="cv-actions">
-                        <!-- Modifier ici le chemin du CV — Ouvre le PDF dans un nouvel onglet -->
-                        <a href="documents/cv-naveen-petter-raj.pdf" class="btn btn--primary btn--modern" target="_blank" rel="noopener noreferrer">
-                            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
-                            Télécharger mon CV
-                            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                    <p style="margin-top: 0.75rem; font-size: 0.88rem;">
+                        <a href="https://www.pearltrees.com" target="_blank" rel="noopener noreferrer">
+                            Ouvrir Pearltrees dans un nouvel onglet →
                         </a>
-                    </div>
+                    </p>
+                </div>
+
+                <div class="articles-grid fade-in">
+                    <article class="article-card">
+                        <div class="article-card__body">
+                            <span class="article-card__date">2026</span>
+                            <h4>Deepfakes audio/vidéo et vérification d'identité</h4>
+                            <p class="article-card__source">Source : ANSSI / Presse cybersécurité</p>
+                            <p class="article-card__summary">
+                                Utilisation de l'IA générative pour usurper l'identité d'un client ou d'un conseiller
+                                lors des procédures d'authentification bancaire.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="article-card">
+                        <div class="article-card__body">
+                            <span class="article-card__date">2026</span>
+                            <h4>Phishing ciblé généré par IA</h4>
+                            <p class="article-card__source">Source : CERT-FR</p>
+                            <p class="article-card__summary">
+                                Automatisation de messages frauduleux crédibles pour contourner la vigilance des
+                                utilisateurs et récupérer leurs accès.
+                            </p>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
-        <!-- ===== Fin de la section CV ===== -->
-
-        <!-- ===== Début de la section Contact ===== -->
-        <section class="section section--alt" id="contact">
-            <div class="container">
-                <div class="section__header fade-in">
-                    <span class="section__tag">Échangeons</span>
-                    <h2 class="section__title">Contact</h2>
-                    <p class="section__subtitle">N'hésitez pas à me contacter pour un stage, une alternance ou toute question.</p>
-                </div>
-
-                <div class="contact-grid fade-in">
-                    <!-- Informations de contact -->
-                    <div class="contact-info">
-                        <div class="contact-info__item">
-                            <span class="contact-info__label">E-mail</span>
-                            <!-- ⚠ À REMPLACER par votre vraie adresse e-mail -->
-                            <a href="mailto:naveen.petter.raj@exemple.fr">naveen.petter.raj@exemple.fr</a>
-                            <small class="contact-info__note">Adresse fictive — à remplacer</small>
-                        </div>
-                        <div class="contact-info__item">
-                            <span class="contact-info__label">LinkedIn</span>
-                            <!-- ⚠ À REMPLACER par votre profil LinkedIn -->
-                            <a href="https://linkedin.com/in/votre-profil" target="_blank" rel="noopener noreferrer">linkedin.com/in/votre-profil</a>
-                            <small class="contact-info__note">Lien fictif — à remplacer</small>
-                        </div>
-                        <div class="contact-info__item">
-                            <span class="contact-info__label">GitHub</span>
-                            <!-- ⚠ À REMPLACER par votre profil GitHub -->
-                            <a href="https://github.com/votre-pseudo" target="_blank" rel="noopener noreferrer">github.com/votre-pseudo</a>
-                            <small class="contact-info__note">Lien fictif — à remplacer</small>
-                        </div>
-                        <div class="contact-info__item">
-                            <span class="contact-info__label">Établissement</span>
-                            <p>Lycée Jean Vilar — BTS SIO SLAM</p>
-                        </div>
-                    </div>
-
-                    <!-- Formulaire de contact -->
-                    <form class="contact-form" id="contact-form" novalidate>
-                        <div class="form-group">
-                            <label for="name">Nom <span aria-hidden="true">*</span></label>
-                            <input type="text" id="name" name="name" required autocomplete="name" placeholder="Votre nom">
-                            <span class="form-error" id="name-error"></span>
-                        </div>
-                        <div class="form-group">
-                            <label for="email">E-mail <span aria-hidden="true">*</span></label>
-                            <input type="email" id="email" name="email" required autocomplete="email" placeholder="votre@email.fr">
-                            <span class="form-error" id="email-error"></span>
-                        </div>
-                        <div class="form-group">
-                            <label for="subject">Sujet <span aria-hidden="true">*</span></label>
-                            <input type="text" id="subject" name="subject" required placeholder="Objet de votre message">
-                            <span class="form-error" id="subject-error"></span>
-                        </div>
-                        <div class="form-group">
-                            <label for="message">Message <span aria-hidden="true">*</span></label>
-                            <textarea id="message" name="message" rows="5" required placeholder="Votre message..."></textarea>
-                            <span class="form-error" id="message-error"></span>
-                        </div>
-                        <button type="submit" class="btn btn--primary btn--full">Envoyer le message</button>
-                        <!-- Message de confirmation (affiché par JavaScript) -->
-                        <div class="form-success" id="form-success" role="alert" hidden>
-                            Votre message a bien été envoyé. Merci pour votre prise de contact !
-                        </div>
-                    </form>
-                </div>
-            </div>
-        </section>
-        <!-- ===== Fin de la section Contact ===== -->
-
     </main>
 
-    <!-- ===== Début du pied de page ===== -->
+    <!-- ================= FOOTER ================= -->
     <footer class="footer">
         <div class="container footer__content">
-            <p>&copy; 2026 Naveen Petter Raj — Portfolio BTS SIO SLAM</p>
-            <p class="footer__school">Lycée Jean Vilar</p>
+            <p>© 2026 Naveen Petter Raj — Portfolio BTS SIO SLAM</p>
+            <p class="footer__school">Lycée Jean Vilar — Plaisir</p>
         </div>
     </footer>
-    <!-- ===== Fin du pied de page ===== -->
 
-    <!-- Bouton retour en haut de la page -->
-    <button class="back-to-top" id="back-to-top" aria-label="Retour en haut de la page" hidden>
-        <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
-    </button>
+    <button class="back-to-top" id="back-to-top" aria-label="Retour en haut">↑</button>
 
-    <!-- Script JavaScript principal — Gère menu, thème, scroll, formulaire -->
     <script src="script.js"></script>
 </body>
 </html>

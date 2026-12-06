@@ -1,17 +1,214 @@
 
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Stages — Naveen Petter Raj</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS principal de ton portfolio -->
     <link rel="stylesheet" href="style.css">
+
+    <!-- Style propre à la page Stages -->
+    <style>
+        /* =====================================
+           PAGE STAGES — LARGE ET MODERNE
+           ===================================== */
+
+        #stages {
+            padding-top: calc(var(--header-height) + 3rem);
+            background: var(--color-bg-alt);
+            color: var(--color-text);
+        }
+
+        /* Utiliser presque toute la largeur */
+        #stages > .container {
+            width: 95%;
+            max-width: 1500px;
+            padding: 0 20px;
+        }
+
+        /* Titre */
+        .stage-heading {
+            text-align: center;
+            margin-bottom: 65px;
+        }
+
+        .stage-heading h1 {
+            font-size: clamp(2.2rem, 4vw, 3.2rem);
+            color: var(--color-text);
+            margin: 12px 0;
+        }
+
+        .stage-heading p {
+            color: var(--color-text-muted);
+        }
+
+        .stage-label {
+            color: var(--color-primary-light);
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* Présentation de l'entreprise */
+        .stage-intro {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            margin-bottom: 75px;
+        }
+
+        .stage-intro h2,
+        .stage-subtitle,
+        .stage-video h2,
+        .stage-bottom h2 {
+            font-size: 1.6rem;
+            color: var(--color-text);
+            margin-bottom: 15px;
+        }
+
+        .stage-intro p,
+        .stage-mission p,
+        .stage-video p,
+        .stage-bottom p {
+            color: var(--color-text-muted);
+            line-height: 1.8;
+            font-size: 1rem;
+        }
+
+        .stage-objective {
+            border-left: 3px solid var(--color-primary);
+            padding-left: 25px;
+        }
+
+        .stage-objective h2 {
+            color: var(--color-primary-light);
+        }
+
+        /* Réalisations */
+        .stage-subtitle {
+            margin-bottom: 30px;
+        }
+
+        .stage-missions {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0 45px;
+            margin-bottom: 85px;
+            border-top: 1px solid var(--color-border);
+        }
+
+        .stage-mission {
+            display: flex;
+            gap: 25px;
+            padding: 28px 5px;
+            border-bottom: 1px solid var(--color-border);
+        }
+
+        .stage-number {
+            color: var(--color-primary-light);
+            font-size: 1.2rem;
+            font-weight: 700;
+            min-width: 35px;
+        }
+
+        .stage-mission h3 {
+            font-size: 1.15rem;
+            color: var(--color-text);
+            margin-bottom: 8px;
+        }
+
+        /* Vidéo large */
+        .stage-video {
+            margin-bottom: 80px;
+        }
+
+        .stage-video p {
+            margin-bottom: 20px;
+        }
+
+        .stage-video__player {
+            width: 100%;
+            max-width: 1200px;
+            margin: 25px auto;
+            aspect-ratio: 16 / 9;
+            overflow: hidden;
+            border-radius: 12px;
+            background: #000;
+        }
+
+        .stage-video__player iframe {
+            width: 100%;
+            height: 100%;
+            display: block;
+            border: none;
+        }
+
+        .stage-video .btn {
+            margin-top: 8px;
+        }
+
+        /* Outils et bilan */
+        .stage-bottom {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            border-top: 1px solid var(--color-border);
+            padding-top: 40px;
+        }
+
+        .stage-bottom h2 {
+            font-size: 1.35rem;
+        }
+
+        .stage-bottom p + p {
+            margin-top: 12px;
+        }
+
+        /* Téléphone */
+        @media (max-width: 768px) {
+            #stages > .container {
+                width: 100%;
+                padding: 0 20px;
+            }
+
+            .stage-intro,
+            .stage-missions,
+            .stage-bottom {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+
+            .stage-heading {
+                margin-bottom: 40px;
+            }
+
+            .stage-intro,
+            .stage-missions,
+            .stage-video {
+                margin-bottom: 50px;
+            }
+
+            .stage-mission {
+                gap: 15px;
+            }
+        }
+    </style>
 </head>
+
 <body>
+
+    <!-- =====================================
+         MENU PRINCIPAL
+         ===================================== -->
 
     <header class="header" id="header">
         <nav class="nav container">
+
             <a href="index.html" class="nav__logo">
                 N.P.<span class="nav__logo-accent">R</span>
             </a>
@@ -27,160 +224,250 @@
             </ul>
 
             <div class="nav__actions">
-                <button class="theme-toggle" id="theme-toggle" aria-label="Changer de thème">
+
+                <button class="theme-toggle"
+                        id="theme-toggle"
+                        aria-label="Changer de thème">
                     <span class="theme-toggle__icon--moon">🌙</span>
                     <span class="theme-toggle__icon--sun">☀️</span>
                 </button>
-                <button class="nav__burger" id="nav-burger" aria-label="Ouvrir le menu">
-                    <span></span><span></span><span></span>
+
+                <button class="nav__burger"
+                        id="nav-burger"
+                        aria-label="Ouvrir le menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
                 </button>
+
             </div>
         </nav>
     </header>
 
     <main>
-        <section class="section section--alt" id="stages">
+
+        <section class="section" id="stages">
             <div class="container">
 
-                <div class="section__header fade-in">
-                    <span class="section__tag">Expérience professionnelle</span>
-                    <h2 class="section__title">Mon stage</h2>
-                    <p class="section__subtitle">
-                        1re année BTS SIO SLAM —
-                        Your Next Car, Champhol • Mai–juin 2026.
+                <!-- TITRE -->
+                <div class="stage-heading">
+
+                    <span class="stage-label">
+                        Expérience professionnelle
+                    </span>
+
+                    <h1>Mon stage</h1>
+
+                    <p>
+                        BTS SIO SLAM — Première année
+                        • Mai à juin 2026 • 6 semaines
                     </p>
+
                 </div>
 
-                <div class="stage-libre fade-in">
+                <!-- ENTREPRISE -->
+                <div class="stage-intro">
 
-                    <div class="stage-libre__top">
-                        <div>
-                            <h3>Your Next Car — Champhol</h3>
-                            <p class="stage-libre__meta">
-                                6 semaines • Achat, vente et financement automobile
-                            </p>
-                        </div>
-                    </div>
+                    <div>
+                        <h2>Your Next Car — Champhol</h2>
 
-                    <!-- ENTREPRISE -->
-                    <div class="stage-libre__block">
-                        <h4>Entreprise &amp; contexte</h4>
                         <p>
-                            Your Next Car est une agence automobile
-                            spécialisée dans l'achat, la vente et
-                            le financement de véhicules.
-                        </p>
-                        <p>
-                            <strong>Mon objectif :</strong>
-                            améliorer la visibilité de l'agence sur Internet
-                            et attirer de nouveaux clients grâce au numérique.
-                        </p>
-                    </div>
-
-                    <!-- MISSIONS -->
-                    <div class="stage-libre__block">
-                        <h4>Mes réalisations</h4>
-
-                        <ul>
-                            <li>
-                                <strong>Création de vidéos :</strong>
-                                tournage et montage de vidéos automobiles
-                                pour Instagram, Facebook et TikTok.
-                            </li>
-
-                            <li>
-                                <strong>Modèle CapCut :</strong>
-                                création d'un modèle réutilisable
-                                pour présenter les nouveaux véhicules.
-                            </li>
-
-                            <li>
-                                <strong>Publicité et visibilité :</strong>
-                                utilisation de Meta Business Suite
-                                et Google Business Profile.
-                            </li>
-
-                            <li>
-                                <strong>Communication numérique :</strong>
-                                création de visuels, d'une affiche QR Code
-                                pour les avis Google et d'une vidéo
-                                sur le leasing avec une voix off IA.
-                            </li>
-                        </ul>
-                    </div>
-
-                    <!-- VIDÉO -->
-                    <div class="stage-libre__block">
-                        <h4>Exemple de réalisation</h4>
-                        <p>
-                            Un exemple vidéo pour illustrer
-                            le travail réalisé pendant mon stage.
+                            Agence spécialisée dans l'achat,
+                            la vente et le financement
+                            automobile (LOA / leasing).
                         </p>
 
-                        <div style="margin-top: 15px; margin-bottom: 15px;">
-                            <iframe
-                                src="https://www.youtube-nocookie.com/embed/_dEtG0F8pWQ"
-                                title="Vidéo liée à mon stage"
-                                loading="lazy"
-                                style="width: 100%; aspect-ratio: 16/9; border: 0; border-radius: 12px;"
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                referrerpolicy="strict-origin-when-cross-origin"
-                                allowfullscreen>
-                            </iframe>
-                        </div>
-
-                        <a href="https://youtu.be/_dEtG0F8pWQ"
+                        <!-- Fiche établissement de l'entreprise -->
+                        <a href="https://share.google/QM1fupFTEOGEgtL3E"
                            class="btn btn--primary btn--small"
                            target="_blank"
-                           rel="noopener noreferrer">
-                            Voir sur YouTube ↗
+                           rel="noopener noreferrer"
+                           style="margin-top: 20px;">
+                            Fiche établissement
                         </a>
                     </div>
 
-                    <!-- OUTILS -->
-                    <div class="stage-libre__block">
-                        <h4>Outils utilisés</h4>
+                    <div class="stage-objective">
 
-                        <p class="stage-libre__inline-list">
+                        <h2>Objectif du stage</h2>
+
+                        <p>
+                            Améliorer la visibilité de l'agence
+                            sur Internet et attirer de nouveaux
+                            clients grâce aux outils numériques.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- RÉALISATIONS -->
+                <h2 class="stage-subtitle">
+                    Mes projets &amp; réalisations
+                </h2>
+
+                <div class="stage-missions">
+
+                    <article class="stage-mission">
+
+                        <span class="stage-number">01</span>
+
+                        <div>
+                            <h3>Création de vidéos automobiles</h3>
+
+                            <p>
+                                Tournage et montage de vidéos
+                                pour Instagram, Facebook et TikTok.
+                            </p>
+                        </div>
+
+                    </article>
+
+                    <article class="stage-mission">
+
+                        <span class="stage-number">02</span>
+
+                        <div>
+                            <h3>Modèle vidéo CapCut</h3>
+
+                            <p>
+                                Création d'un modèle réutilisable
+                                pour présenter rapidement
+                                les nouveaux véhicules.
+                            </p>
+                        </div>
+
+                    </article>
+
+                    <article class="stage-mission">
+
+                        <span class="stage-number">03</span>
+
+                        <div>
+                            <h3>Publicité et visibilité</h3>
+
+                            <p>
+                                Utilisation de Meta Business Suite
+                                et Google Business Profile.
+                            </p>
+                        </div>
+
+                    </article>
+
+                    <article class="stage-mission">
+
+                        <span class="stage-number">04</span>
+
+                        <div>
+                            <h3>Communication et IA</h3>
+
+                            <p>
+                                Création de visuels, affiche QR Code
+                                pour les avis clients et vidéo
+                                sur le leasing avec voix off IA.
+                            </p>
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <!-- VIDÉO -->
+                <div class="stage-video">
+
+                    <span class="stage-label">
+                        Exemple de réalisation
+                    </span>
+
+                    <h2>Vidéo sur le leasing automobile</h2>
+
+                    <p>
+                        Une réalisation concrète
+                        effectuée pendant mon stage.
+                    </p>
+
+                    <div class="stage-video__player">
+
+                        <iframe
+                            src="https://www.youtube-nocookie.com/embed/_dEtG0F8pWQ"
+                            title="Vidéo sur la LOA — Your Next Car"
+                            loading="lazy"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen>
+                        </iframe>
+
+                    </div>
+
+                    <a href="https://youtu.be/_dEtG0F8pWQ"
+                       class="btn btn--primary btn--small"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Voir sur YouTube ↗
+                    </a>
+
+                </div>
+
+                <!-- BILAN -->
+                <div class="stage-bottom">
+
+                    <div>
+                        <h2>Outils utilisés</h2>
+
+                        <p>
                             CapCut • Canva • ElevenLabs •
-                            Meta Business Suite • Google Business Profile
+                            Meta Business Suite •
+                            Google Business Profile
                         </p>
 
                         <p>
-                            <strong>IA expérimentées :</strong>
+                            IA expérimentées :
                             Runway, Kling AI et Luma.
                         </p>
                     </div>
 
-                    <!-- BILAN -->
-                    <div class="stage-libre__block">
-                        <h4>Ce que ce stage m'a apporté</h4>
+                    <div>
+                        <h2>Ce que j'ai appris</h2>
+
                         <p>
-                            J'ai appris à comprendre les besoins
-                            d'une entreprise et à utiliser les outils
-                            numériques pour améliorer sa visibilité
-                            et attirer des clients.
-                        </p>
-                        <p>
-                            J'ai aussi découvert les possibilités
-                            et les limites de l'intelligence artificielle,
-                            tout en gagnant en autonomie.
+                            Comprendre les besoins d'une entreprise,
+                            utiliser les outils numériques
+                            pour attirer des clients et découvrir
+                            les possibilités et les limites de l'IA.
                         </p>
                     </div>
 
                 </div>
+
             </div>
         </section>
+
     </main>
 
+    <!-- FOOTER -->
     <footer class="footer">
         <div class="container footer__content">
-            <p>© 2026 Naveen Petter Raj — Portfolio BTS SIO SLAM</p>
-            <p class="footer__school">Lycée Jean Vilar — Plaisir</p>
+
+            <p>
+                © 2026 Naveen Petter Raj —
+                Portfolio BTS SIO SLAM
+            </p>
+
+            <p class="footer__school">
+                Lycée Jean Vilar — Plaisir
+            </p>
+
         </div>
     </footer>
 
-    <button class="back-to-top" id="back-to-top" aria-label="Retour en haut">↑</button>
+    <!-- BOUTON RETOUR EN HAUT -->
+    <button class="back-to-top"
+            id="back-to-top"
+            aria-label="Retour en haut">
+        ↑
+    </button>
+
+    <!-- JAVASCRIPT -->
     <script src="script.js"></script>
+
 </body>
 </html>

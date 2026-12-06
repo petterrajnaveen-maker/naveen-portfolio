@@ -1034,4 +1034,71 @@ h1, h2, h3, h4 {
     html {
         scroll-behavior: auto;
     }
+
+/* =========================================
+   PAGE STAGES — AFFICHAGE PLUS LARGE
+   ========================================= */
+
+/* Agrandir la zone principale du stage */
+#stages > .container {
+    max-width: 1600px;
+    width: 96%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Supprimer la limite de 780px */
+#stages .stage-libre {
+    max-width: 100%;
+    width: 100%;
+    margin: 0;
+    padding-left: 30px;
+    border-left: 3px solid var(--color-primary);
+}
+
+/* Espacer les différentes parties */
+#stages .stage-libre__block {
+    margin-bottom: 35px;
+}
+
+/* Agrandir légèrement les titres */
+#stages .stage-libre__block h4 {
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+}
+
+/* Rendre le texte plus lisible */
+#stages .stage-libre__block p,
+#stages .stage-libre__block li {
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+/* Agrandir la vidéo */
+#stages iframe {
+    width: 100%;
+    max-width: 1100px;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    display: block;
+    border-radius: 12px;
+}
+
+/* Adaptation sur téléphone */
+@media (max-width: 768px) {
+    #stages > .container {
+        width: 100%;
+        padding: 0 18px;
+    }
+
+    #stages .stage-libre {
+        padding-left: 16px;
+    }
+
+    #stages .stage-libre__block p,
+    #stages .stage-libre__block li {
+        font-size: 0.95rem;
+    }
+}
+
 }

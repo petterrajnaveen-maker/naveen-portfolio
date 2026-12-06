@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veille technologique — Naveen Petter Raj</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="index.html" class="nav__logo">
+                N.P.<span class="nav__logo-accent">R</span>
+            </a>
+
+            <ul class="nav__menu" id="nav-menu">
+                <li><a href="index.html" class="nav__link">Accueil</a></li>
+                <li><a href="apropos.html" class="nav__link">À propos</a></li>
+                <li><a href="bts-sio.html" class="nav__link">BTS SIO</a></li>
+                <li><a href="competences.html" class="nav__link">Compétences</a></li>
+                <li><a href="realisations.html" class="nav__link">Réalisations</a></li>
+                <li><a href="stages.html" class="nav__link">Stages</a></li>
+                <li><a href="veille.html" class="nav__link active">Veille</a></li>
+            </ul>
+
+            <div class="nav__actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Changer de thème">
+                    <span class="theme-toggle__icon--moon">🌙</span>
+                    <span class="theme-toggle__icon--sun">☀️</span>
+                </button>
+                <button class="nav__burger" id="nav-burger" aria-label="Ouvrir le menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section" id="veille">
+            <div class="container">
+
+                <div class="section__header fade-in">
+                    <span class="section__tag">Actualité</span>
+                    <h2 class="section__title">Veille technologique</h2>
+                    <p class="section__subtitle">
+                        Suivi des évolutions liées à la cybersécurité
+                        et à l'intelligence artificielle.
+                    </p>
+                </div>
+
+                <!-- SUJET -->
+                <div class="veille-topic fade-in">
+                    <h3>Problématique</h3>
+                    <p class="veille-problematique">
+                        L'impact de l'IA générative
+                        sur le contournement des sécurités bancaires.
+                    </p>
+                </div>
+
+                <!-- OUTILS -->
+                <div class="veille-tools fade-in">
+                    <h3>Outils de veille</h3>
+
+                    <div class="veille-tools-grid">
+                        <span class="veille-tool">Pearltrees</span>
+                        <span class="veille-tool">Google Alertes</span>
+                        <span class="veille-tool">CERT-FR / ANSSI</span>
+                        <span class="veille-tool">Flux RSS spécialisés</span>
+                    </div>
+                </div>
+
+                <!-- PEARLTREES -->
+                <div class="veille-tools fade-in">
+                    <h3>Ma collection Pearltrees</h3>
+
+                    <p>
+                        Retrouvez les articles et ressources
+                        que je rassemble pour ma veille.
+                    </p>
+
+                    <div style="width: 100%; border: 1px solid var(--color-border); border-radius: 12px; overflow: hidden; background: #fff; margin-top: 15px;">
+                        <iframe
+                            src="https://www.pearltrees.com/naveenpr?embed=2"
+                            width="100%"
+                            height="520"
+                            style="border: 0; display: block;"
+                            loading="lazy"
+                            title="Ma veille technologique sur Pearltrees">
+                        </iframe>
+                    </div>
+
+                    <p style="margin-top: 15px;">
+                        <a href="https://www.pearltrees.com/naveenpr"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn btn--primary btn--small">
+                            Ouvrir mon Pearltrees ↗
+                        </a>
+                    </p>
+                </div>
+
+                <!-- NOTIONS SUIVIES -->
+                <div class="articles-grid fade-in">
+
+                    <article class="article-card">
+                        <div class="article-card__body">
+                            <h4>Deepfakes et vérification d'identité</h4>
+
+                            <p class="article-card__summary">
+                                L'IA peut imiter une voix ou un visage
+                                pour rendre une tentative d'escroquerie
+                                plus crédible.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="article-card">
+                        <div class="article-card__body">
+                            <h4>Phishing généré par IA</h4>
+
+                            <p class="article-card__summary">
+                                L'IA permet de produire des messages
+                                frauduleux plus convaincants
+                                pour tromper les utilisateurs.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__content">
+            <p>© 2026 Naveen Petter Raj — Portfolio BTS SIO SLAM</p>
+            <p class="footer__school">Lycée Jean Vilar — Plaisir</p>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="back-to-top" aria-label="Retour en haut">↑</button>
+    <script src="script.js"></script>
+</body>
+</html>

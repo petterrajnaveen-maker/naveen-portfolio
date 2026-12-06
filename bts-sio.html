@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BTS SIO — Naveen Petter Raj</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="index.html" class="nav__logo">
+                N.P.<span class="nav__logo-accent">R</span>
+            </a>
+
+            <ul class="nav__menu" id="nav-menu">
+                <li><a href="index.html" class="nav__link">Accueil</a></li>
+                <li><a href="apropos.html" class="nav__link">À propos</a></li>
+                <li><a href="bts-sio.html" class="nav__link active">BTS SIO</a></li>
+                <li><a href="competences.html" class="nav__link">Compétences</a></li>
+                <li><a href="realisations.html" class="nav__link">Réalisations</a></li>
+                <li><a href="stages.html" class="nav__link">Stages</a></li>
+                <li><a href="veille.html" class="nav__link">Veille</a></li>
+            </ul>
+
+            <div class="nav__actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Changer de thème">
+                    <span class="theme-toggle__icon--moon">🌙</span>
+                    <span class="theme-toggle__icon--sun">☀️</span>
+                </button>
+                <button class="nav__burger" id="nav-burger" aria-label="Ouvrir le menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section" id="btssio">
+            <div class="container">
+
+                <div class="section__header fade-in">
+                    <span class="section__tag">Formation</span>
+                    <h2 class="section__title">Le BTS SIO</h2>
+                    <p class="section__subtitle">
+                        Brevet de Technicien Supérieur —
+                        Services Informatiques aux Organisations.
+                    </p>
+                </div>
+
+                <div class="bts__options fade-in">
+
+                    <div class="card">
+                        <h3>Option SISR</h3>
+                        <p class="card__subtitle">
+                            Solutions d'Infrastructure, Systèmes et Réseaux
+                        </p>
+                        <p>
+                            Administration des systèmes, gestion des réseaux,
+                            virtualisation et maintien en condition
+                            opérationnelle des infrastructures informatiques.
+                        </p>
+                    </div>
+
+                    <div class="card card--highlight">
+                        <span class="card__badge">Mon option</span>
+                        <h3>Option SLAM</h3>
+                        <p class="card__subtitle">
+                            Solutions Logicielles et Applications Métiers
+                        </p>
+                        <p>
+                            Conception, développement et maintenance
+                            d'applications web et logicielles,
+                            gestion de bases de données
+                            et cybersécurité applicative.
+                        </p>
+                    </div>
+
+                </div>
+
+                <h3 class="bts__domains-title fade-in">
+                    Blocs de compétences
+                </h3>
+
+                <div class="domains-grid fade-in">
+
+                    <div class="domain-card">
+                        <span class="domain-card__icon">
+                            <i class="fa-solid fa-server"></i>
+                        </span>
+                        <h4>Support et mise à disposition</h4>
+                        <p>
+                            Gestion du patrimoine informatique,
+                            incidents et assistance aux utilisateurs.
+                        </p>
+                    </div>
+
+                    <div class="domain-card">
+                        <span class="domain-card__icon">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </span>
+                        <h4>Conception et développement</h4>
+                        <p>
+                            Analyse des besoins, modélisation de données,
+                            développement et tests d'applications.
+                        </p>
+                    </div>
+
+                    <div class="domain-card">
+                        <span class="domain-card__icon">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </span>
+                        <h4>Cybersécurité</h4>
+                        <p>
+                            Protection des données, authentification,
+                            requêtes préparées et bonnes pratiques.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__content">
+            <p>© 2026 Naveen Petter Raj — Portfolio BTS SIO SLAM</p>
+            <p class="footer__school">Lycée Jean Vilar — Plaisir</p>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="back-to-top" aria-label="Retour en haut">↑</button>
+    <script src="script.js"></script>
+</body>
+</html>

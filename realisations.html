@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réalisations — Naveen Petter Raj</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="index.html" class="nav__logo">
+                N.P.<span class="nav__logo-accent">R</span>
+            </a>
+
+            <ul class="nav__menu" id="nav-menu">
+                <li><a href="index.html" class="nav__link">Accueil</a></li>
+                <li><a href="apropos.html" class="nav__link">À propos</a></li>
+                <li><a href="bts-sio.html" class="nav__link">BTS SIO</a></li>
+                <li><a href="competences.html" class="nav__link">Compétences</a></li>
+                <li><a href="realisations.html" class="nav__link active">Réalisations</a></li>
+                <li><a href="stages.html" class="nav__link">Stages</a></li>
+                <li><a href="veille.html" class="nav__link">Veille</a></li>
+            </ul>
+
+            <div class="nav__actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Changer de thème">
+                    <span class="theme-toggle__icon--moon">🌙</span>
+                    <span class="theme-toggle__icon--sun">☀️</span>
+                </button>
+                <button class="nav__burger" id="nav-burger" aria-label="Ouvrir le menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section" id="realisations">
+            <div class="container">
+
+                <div class="section__header fade-in">
+                    <span class="section__tag">Projets</span>
+                    <h2 class="section__title">Réalisations</h2>
+                    <p class="section__subtitle">
+                        Mes principaux projets réalisés
+                        dans le cadre du BTS SIO SLAM.
+                    </p>
+                </div>
+
+                <div class="projects-grid fade-in">
+
+                    <!-- PROJET 1 : PORTFOLIO -->
+                    <article class="project-card">
+
+                        <div class="project-card__image">
+                            <img src="assets/projet-portfolio.jpg"
+                                 alt="Capture d'écran du portfolio BTS SIO">
+                        </div>
+
+                        <div class="project-card__body">
+                            <h3>Portfolio BTS SIO</h3>
+
+                            <p>
+                                Site personnel présentant mon parcours,
+                                mes compétences, mes stages
+                                et ma veille technologique.
+                            </p>
+
+                            <div class="project-card__tags">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- PROJET 2 : GAMESHELF -->
+                    <article class="project-card">
+
+                        <div class="project-card__image">
+                            <img src="assets/projet-gameshelf.jpg"
+                                 alt="Capture du projet GameShelf">
+                        </div>
+
+                        <div class="project-card__body">
+                            <h3>GameShelf — En cours</h3>
+
+                            <p>
+                                Application web de catalogue de jeux vidéo,
+                                avec gestion de collections personnelles
+                                et avis des utilisateurs.
+                                Projet réalisé en groupe.
+                            </p>
+
+                            <div class="project-card__tags">
+                                <span>Symfony</span>
+                                <span>PHP</span>
+                                <span>Twig</span>
+                                <span>MySQL</span>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__content">
+            <p>© 2026 Naveen Petter Raj — Portfolio BTS SIO SLAM</p>
+            <p class="footer__school">Lycée Jean Vilar — Plaisir</p>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="back-to-top" aria-label="Retour en haut">↑</button>
+    <script src="script.js"></script>
+</body>
+</html>

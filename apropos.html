@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos — Naveen Petter Raj</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="index.html" class="nav__logo">
+                N.P.<span class="nav__logo-accent">R</span>
+            </a>
+
+            <ul class="nav__menu" id="nav-menu">
+                <li><a href="index.html" class="nav__link">Accueil</a></li>
+                <li><a href="apropos.html" class="nav__link active">À propos</a></li>
+                <li><a href="bts-sio.html" class="nav__link">BTS SIO</a></li>
+                <li><a href="competences.html" class="nav__link">Compétences</a></li>
+                <li><a href="realisations.html" class="nav__link">Réalisations</a></li>
+                <li><a href="stages.html" class="nav__link">Stages</a></li>
+                <li><a href="veille.html" class="nav__link">Veille</a></li>
+            </ul>
+
+            <div class="nav__actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Changer de thème">
+                    <span class="theme-toggle__icon--moon">🌙</span>
+                    <span class="theme-toggle__icon--sun">☀️</span>
+                </button>
+                <button class="nav__burger" id="nav-burger" aria-label="Ouvrir le menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section section--alt" id="apropos">
+            <div class="container">
+
+                <div class="section__header fade-in">
+                    <span class="section__tag">Présentation</span>
+                    <h2 class="section__title">À propos</h2>
+                    <p class="section__subtitle">
+                        Mon parcours, mes objectifs en développement logiciel
+                        et mes qualités.
+                    </p>
+                </div>
+
+                <div class="about__grid fade-in">
+
+                    <div class="about__text">
+                        <p>
+                            Je suis <strong>Naveen Petter Raj</strong>,
+                            étudiant en <strong>BTS SIO option SLAM</strong>
+                            (Solutions Logicielles et Applications Métiers)
+                            au <strong>lycée Jean Vilar à Plaisir</strong>.
+                        </p>
+
+                        <p>
+                            Passionné par le développement web et logiciel,
+                            je conçois des applications structurées
+                            (PHP, SQL, HTML/CSS, JavaScript, Python)
+                            et j'accorde une attention particulière
+                            à la qualité du code et à la sécurité.
+                        </p>
+
+                        <div class="about__cv">
+                            <a href="documents/cv-naveen-petter-raj.pdf"
+                               class="btn btn--primary btn--small"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                <i class="fa-solid fa-file-pdf"></i>
+                                Ouvrir mon CV (PDF)
+                            </a>
+                        </div>
+
+                        <div class="about__qualities">
+                            <h3>Qualités</h3>
+
+                            <ul class="qualities-list">
+                                <li>Rigueur</li>
+                                <li>Persévérance</li>
+                                <li>Esprit d'équipe</li>
+                                <li>Curiosité technique</li>
+                                <li>Sens de l'organisation</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline">
+                        <h3 class="timeline__title">Parcours</h3>
+
+                        <div class="timeline__item">
+                            <span class="timeline__dot"></span>
+                            <span class="timeline__date">2025 — 2027</span>
+                            <div class="timeline__content">
+                                <h4>BTS SIO — Option SLAM</h4>
+                                <p>
+                                    Lycée Jean Vilar, Plaisir (78) —
+                                    Développement d'applications et bases de données.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="timeline__item">
+                            <span class="timeline__dot"></span>
+                            <span class="timeline__date">Mai — Juin 2026</span>
+                            <div class="timeline__content">
+                                <h4>Stage de 1re année — Your Next Car</h4>
+                                <p>
+                                    Supports numériques, communication digitale
+                                    et base de données MySQL.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="timeline__item">
+                            <span class="timeline__dot"></span>
+                            <span class="timeline__date">2025</span>
+                            <div class="timeline__content">
+                                <h4>Baccalauréat &amp; BAFA</h4>
+                                <p>
+                                    Obtention du baccalauréat et du brevet
+                                    d'aptitude aux fonctions d'animateur.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__content">
+            <p>© 2026 Naveen Petter Raj — Portfolio BTS SIO SLAM</p>
+            <p class="footer__school">Lycée Jean Vilar — Plaisir</p>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="back-to-top" aria-label="Retour en haut">↑</button>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,87 +1,379 @@
 
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Veille technologique — Naveen Petter Raj</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
     <link rel="stylesheet" href="style.css">
+
+    <!-- Styles complémentaires pour la veille -->
+    <style>
+        /* Espacement des différentes parties */
+        #veille {
+            padding-top: calc(var(--header-height) + 3rem);
+        }
+
+        #veille .veille-partie {
+            margin-bottom: 45px;
+        }
+
+        #veille .veille-partie h3 {
+            font-size: 1.25rem;
+            color: var(--color-text);
+            margin-bottom: 14px;
+        }
+
+        #veille .veille-partie p {
+            color: var(--color-text-muted);
+            line-height: 1.8;
+        }
+
+        /* Méthode de veille */
+        .veille-methode {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .veille-etape {
+            padding: 20px;
+            border: 1px solid var(--color-border);
+            border-radius: 12px;
+            background: var(--color-bg-card);
+        }
+
+        .veille-etape span {
+            color: var(--color-primary-light);
+            font-weight: 700;
+            font-size: 0.9rem;
+        }
+
+        .veille-etape h4 {
+            margin: 10px 0;
+            color: var(--color-text);
+        }
+
+        .veille-etape p {
+            font-size: 0.9rem;
+        }
+
+        /* Liens vers les sources */
+        .veille-sources {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .veille-source {
+            border: 1px solid var(--color-border);
+            border-radius: 12px;
+            padding: 22px;
+            background: var(--color-bg-card);
+        }
+
+        .veille-source h4 {
+            font-size: 1rem;
+            margin-bottom: 10px;
+            color: var(--color-text);
+        }
+
+        .veille-source p {
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+        }
+
+        .veille-source a {
+            color: var(--color-primary-light);
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        /* Bilan personnel */
+        .veille-bilan {
+            padding-left: 20px;
+            border-left: 3px solid var(--color-primary);
+        }
+
+        /* Version téléphone */
+        @media (max-width: 768px) {
+            .veille-methode,
+            .veille-sources {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
 </head>
+
 <body>
+
+    <!-- ================= MENU ================= -->
 
     <header class="header" id="header">
         <nav class="nav container">
+
             <a href="index.html" class="nav__logo">
                 N.P.<span class="nav__logo-accent">R</span>
             </a>
 
             <ul class="nav__menu" id="nav-menu">
-                <li><a href="index.html" class="nav__link">Accueil</a></li>
-                <li><a href="apropos.html" class="nav__link">À propos</a></li>
-                <li><a href="bts-sio.html" class="nav__link">BTS SIO</a></li>
-                <li><a href="competences.html" class="nav__link">Compétences</a></li>
-                <li><a href="realisations.html" class="nav__link">Réalisations</a></li>
-                <li><a href="stages.html" class="nav__link">Stages</a></li>
-                <li><a href="veille.html" class="nav__link active">Veille</a></li>
+
+                <li>
+                    <a href="index.html" class="nav__link">
+                        Accueil
+                    </a>
+                </li>
+
+                <li>
+                    <a href="apropos.html" class="nav__link">
+                        À propos
+                    </a>
+                </li>
+
+                <li>
+                    <a href="bts-sio.html" class="nav__link">
+                        BTS SIO
+                    </a>
+                </li>
+
+                <li>
+                    <a href="competences.html" class="nav__link">
+                        Compétences
+                    </a>
+                </li>
+
+                <li>
+                    <a href="realisations.html" class="nav__link">
+                        Projets
+                    </a>
+                </li>
+
+                <li>
+                    <a href="stages.html" class="nav__link">
+                        Stages
+                    </a>
+                </li>
+
+                <li>
+                    <a href="veille.html" class="nav__link active">
+                        Veille
+                    </a>
+                </li>
+
             </ul>
 
             <div class="nav__actions">
-                <button class="theme-toggle" id="theme-toggle" aria-label="Changer de thème">
+
+                <button class="theme-toggle"
+                        id="theme-toggle"
+                        aria-label="Changer de thème">
+
                     <span class="theme-toggle__icon--moon">🌙</span>
                     <span class="theme-toggle__icon--sun">☀️</span>
+
                 </button>
-                <button class="nav__burger" id="nav-burger" aria-label="Ouvrir le menu">
-                    <span></span><span></span><span></span>
+
+                <button class="nav__burger"
+                        id="nav-burger"
+                        aria-label="Ouvrir le menu">
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
                 </button>
+
             </div>
         </nav>
     </header>
 
     <main>
+
         <section class="section" id="veille">
             <div class="container">
 
+                <!-- TITRE PRINCIPAL -->
+
                 <div class="section__header fade-in">
-                    <span class="section__tag">Actualité</span>
-                    <h2 class="section__title">Veille technologique</h2>
+
+                    <span class="section__tag">
+                        Actualité
+                    </span>
+
+                    <h2 class="section__title">
+                        Veille technologique
+                    </h2>
+
                     <p class="section__subtitle">
                         Suivi des évolutions liées à la cybersécurité
                         et à l'intelligence artificielle.
                     </p>
+
                 </div>
 
-                <!-- SUJET -->
-                <div class="veille-topic fade-in">
-                    <h3>Problématique</h3>
+                <!-- 1. DÉFINITION -->
+
+                <div class="veille-partie">
+
+                    <h3>Qu'est-ce que la veille technologique ?</h3>
+
+                    <p>
+                        La veille technologique consiste à rechercher,
+                        sélectionner et suivre des informations
+                        sur les nouvelles technologies.
+                    </p>
+
+                    <p>
+                        Elle permet de rester informé des nouveautés,
+                        des risques et des évolutions
+                        dans le domaine informatique.
+                    </p>
+
+                </div>
+
+                <!-- 2. MON SUJET -->
+
+                <div class="veille-partie veille-topic">
+
+                    <h3>Mon sujet de veille</h3>
+
                     <p class="veille-problematique">
                         L'impact de l'IA générative
                         sur le contournement des sécurités bancaires.
                     </p>
+
+                    <p style="margin-top: 15px;">
+                        J'ai choisi ce sujet car l'intelligence
+                        artificielle évolue rapidement et peut
+                        être utilisée pour rendre certaines
+                        fraudes bancaires plus crédibles.
+                    </p>
+
                 </div>
 
-                <!-- OUTILS -->
-                <div class="veille-tools fade-in">
-                    <h3>Outils de veille</h3>
+                <!-- 3. OUTILS -->
+
+                <div class="veille-partie veille-tools">
+
+                    <h3>Outils et sources de veille</h3>
 
                     <div class="veille-tools-grid">
-                        <span class="veille-tool">Pearltrees</span>
-                        <span class="veille-tool">Google Alertes</span>
-                        <span class="veille-tool">CERT-FR / ANSSI</span>
-                        <span class="veille-tool">Flux RSS spécialisés</span>
+
+                        <span class="veille-tool">
+                            Pearltrees
+                        </span>
+
+                        <span class="veille-tool">
+                            Google Alertes
+                        </span>
+
+                        <span class="veille-tool">
+                            CERT-FR / ANSSI
+                        </span>
+
+                        <span class="veille-tool">
+                            Sites spécialisés
+                        </span>
+
                     </div>
+
+                    <p style="margin-top: 16px;">
+                        Pearltrees me permet de conserver
+                        et de classer les articles trouvés.
+                        Les sources spécialisées me servent
+                        à vérifier les informations.
+                    </p>
+
                 </div>
 
-                <!-- PEARLTREES -->
-                <div class="veille-tools fade-in">
+                <!-- 4. MÉTHODE DE VEILLE -->
+
+                <div class="veille-partie">
+
+                    <h3>Ma méthode de veille</h3>
+
+                    <div class="veille-methode">
+
+                        <div class="veille-etape">
+
+                            <span>01</span>
+
+                            <h4>Rechercher</h4>
+
+                            <p>
+                                Je recherche des articles
+                                sur l'IA, les deepfakes
+                                et les fraudes bancaires.
+                            </p>
+
+                        </div>
+
+                        <div class="veille-etape">
+
+                            <span>02</span>
+
+                            <h4>Analyser</h4>
+
+                            <p>
+                                Je vérifie la source,
+                                la date de publication
+                                et les informations importantes.
+                            </p>
+
+                        </div>
+
+                        <div class="veille-etape">
+
+                            <span>03</span>
+
+                            <h4>Organiser</h4>
+
+                            <p>
+                                Je conserve les articles
+                                pertinents sur Pearltrees
+                                pour suivre l'évolution du sujet.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <p style="margin-top: 15px;">
+                        <strong>Objectif :</strong>
+                        consulter de nouvelles informations
+                        environ tous les deux jours.
+                    </p>
+
+                </div>
+
+                <!-- 5. PEARLTREES -->
+
+                <div class="veille-partie">
+
                     <h3>Ma collection Pearltrees</h3>
 
                     <p>
                         Retrouvez les articles et ressources
-                        que je rassemble pour ma veille.
+                        sélectionnés pour ma veille.
                     </p>
 
-                    <div style="width: 100%; border: 1px solid var(--color-border); border-radius: 12px; overflow: hidden; background: #fff; margin-top: 15px;">
+                    <div style="
+                        width: 100%;
+                        border: 1px solid var(--color-border);
+                        border-radius: 12px;
+                        overflow: hidden;
+                        background: #fff;
+                        margin-top: 20px;
+                    ">
+
                         <iframe
                             src="https://www.pearltrees.com/naveenpr?embed=2"
                             width="100%"
@@ -90,59 +382,205 @@
                             loading="lazy"
                             title="Ma veille technologique sur Pearltrees">
                         </iframe>
+
                     </div>
 
-                    <p style="margin-top: 15px;">
+                    <p style="margin-top: 18px;">
+
                         <a href="https://www.pearltrees.com/naveenpr"
                            target="_blank"
                            rel="noopener noreferrer"
                            class="btn btn--primary btn--small">
+
                             Ouvrir mon Pearltrees ↗
+
                         </a>
+
                     </p>
+
                 </div>
 
-                <!-- NOTIONS SUIVIES -->
-                <div class="articles-grid fade-in">
+                <!-- 6. ARTICLES ET SOURCES -->
 
-                    <article class="article-card">
-                        <div class="article-card__body">
-                            <h4>Deepfakes et vérification d'identité</h4>
+                <div class="veille-partie">
 
-                            <p class="article-card__summary">
-                                L'IA peut imiter une voix ou un visage
-                                pour rendre une tentative d'escroquerie
-                                plus crédible.
+                    <h3>Articles et sources</h3>
+
+                    <p>
+                        Deux ressources pour comprendre
+                        les dangers de l'IA générative
+                        dans le secteur bancaire.
+                    </p>
+
+                    <div class="veille-sources">
+
+                        <!-- SOURCE CNIL -->
+
+                        <article class="veille-source">
+
+                            <h4>
+                                Les dangers des deepfakes
+                            </h4>
+
+                            <p>
+                                <strong>Source :</strong> CNIL
                             </p>
-                        </div>
-                    </article>
 
-                    <article class="article-card">
-                        <div class="article-card__body">
-                            <h4>Phishing généré par IA</h4>
-
-                            <p class="article-card__summary">
-                                L'IA permet de produire des messages
-                                frauduleux plus convaincants
-                                pour tromper les utilisateurs.
+                            <p>
+                                Les deepfakes peuvent imiter
+                                une voix ou un visage
+                                pour tromper les victimes.
                             </p>
-                        </div>
-                    </article>
+
+                            <a href="https://www.cnil.fr/fr/hypertrucage-deepfake"
+                               target="_blank"
+                               rel="noopener noreferrer">
+
+                                Lire l'article ↗
+
+                            </a>
+
+                        </article>
+
+                        <!-- SOURCE BANQUE DE FRANCE -->
+
+                        <article class="veille-source">
+
+                            <h4>
+                                L'IA et la sécurité bancaire
+                            </h4>
+
+                            <p>
+                                <strong>Source :</strong> Banque de France
+                            </p>
+
+                            <p>
+                                Les banques doivent s'adapter
+                                aux nouveaux risques créés
+                                par l'intelligence artificielle.
+                            </p>
+
+                            <a href="https://www.banque-france.fr/fr/actualites/comment-lintelligence-artificielle-redessine-t-elle-la-securite-bancaire"
+                               target="_blank"
+                               rel="noopener noreferrer">
+
+                                Lire l'article ↗
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+                <!-- 7. PRINCIPAUX RISQUES -->
+
+                <div class="veille-partie">
+
+                    <h3>Les risques que je suis</h3>
+
+                    <div class="articles-grid">
+
+                        <article class="article-card">
+
+                            <div class="article-card__body">
+
+                                <h4>
+                                    Deepfakes et usurpation d'identité
+                                </h4>
+
+                                <p class="article-card__summary">
+                                    L'IA peut imiter une voix
+                                    ou un visage pour rendre
+                                    une escroquerie plus crédible.
+                                </p>
+
+                            </div>
+
+                        </article>
+
+                        <article class="article-card">
+
+                            <div class="article-card__body">
+
+                                <h4>
+                                    Phishing généré par IA
+                                </h4>
+
+                                <p class="article-card__summary">
+                                    L'IA facilite la création
+                                    de faux messages
+                                    destinés à tromper
+                                    les utilisateurs.
+                                </p>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+                <!-- 8. BILAN PERSONNEL -->
+
+                <div class="veille-partie">
+
+                    <h3>Ce que j'ai retenu</h3>
+
+                    <div class="veille-bilan">
+
+                        <p>
+                            L'IA générative peut rendre
+                            les fraudes plus difficiles
+                            à reconnaître, notamment
+                            grâce aux deepfakes.
+                        </p>
+
+                        <p>
+                            Mais l'intelligence artificielle
+                            peut aussi aider les banques
+                            à détecter les fraudes.
+                        </p>
+
+                    </div>
 
                 </div>
 
             </div>
         </section>
+
     </main>
 
+    <!-- FOOTER -->
+
     <footer class="footer">
+
         <div class="container footer__content">
-            <p>© 2026 Naveen Petter Raj — Portfolio BTS SIO SLAM</p>
-            <p class="footer__school">Lycée Jean Vilar — Plaisir</p>
+
+            <p>
+                © 2026 Naveen Petter Raj —
+                Portfolio BTS SIO SLAM
+            </p>
+
+            <p class="footer__school">
+                Lycée Jean Vilar — Plaisir
+            </p>
+
         </div>
+
     </footer>
 
-    <button class="back-to-top" id="back-to-top" aria-label="Retour en haut">↑</button>
+    <!-- RETOUR EN HAUT -->
+
+    <button class="back-to-top"
+            id="back-to-top"
+            aria-label="Retour en haut">
+        ↑
+    </button>
+
     <script src="script.js"></script>
+
 </body>
 </html>

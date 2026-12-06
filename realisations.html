@@ -1,123 +1,708 @@
 
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Réalisations — Naveen Petter Raj</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <title>Projets — Naveen Petter Raj</title>
+
+    <!-- CSS principal du portfolio -->
     <link rel="stylesheet" href="style.css">
+
+    <!-- Style propre à la page Projets -->
+    <style>
+        /* =====================================
+           PAGE PROJETS — GAMESHELF
+           ===================================== */
+
+        #realisations {
+            padding-top: calc(var(--header-height) + 3rem);
+            min-height: 100vh;
+        }
+
+        #realisations > .container {
+            width: 95%;
+            max-width: 1350px;
+        }
+
+        /* Présentation principale */
+        .game-header {
+            margin-bottom: 55px;
+        }
+
+        .game-label {
+            color: var(--color-primary-light);
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .game-header h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            margin: 12px 0;
+            color: var(--color-text);
+        }
+
+        .game-intro {
+            max-width: 850px;
+            font-size: 1.1rem;
+            color: var(--color-text-muted);
+            line-height: 1.8;
+        }
+
+        .game-status {
+            display: inline-block;
+            margin-top: 20px;
+            color: var(--color-primary-light);
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        /* Informations générales */
+        .game-info {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            padding: 30px 0;
+            margin-bottom: 65px;
+            border-top: 1px solid var(--color-border);
+            border-bottom: 1px solid var(--color-border);
+        }
+
+        .game-info span {
+            display: block;
+            color: var(--color-text-muted);
+            font-size: 0.85rem;
+            margin-bottom: 8px;
+        }
+
+        .game-info strong {
+            color: var(--color-text);
+            font-size: 1rem;
+        }
+
+        /* Sections du projet */
+        .game-section {
+            margin-bottom: 70px;
+        }
+
+        .game-section h2 {
+            color: var(--color-text);
+            font-size: 1.65rem;
+            margin-bottom: 22px;
+        }
+
+        .game-section p {
+            color: var(--color-text-muted);
+            line-height: 1.8;
+        }
+
+        /* Listes */
+        .game-list {
+            list-style: none;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px 35px;
+        }
+
+        .game-list li {
+            border-bottom: 1px solid var(--color-border);
+            padding: 12px 0;
+            color: var(--color-text-muted);
+        }
+
+        .game-list li::before {
+            content: "✓";
+            color: var(--color-primary-light);
+            margin-right: 12px;
+            font-weight: 700;
+        }
+
+        /* Ma contribution */
+        .game-contribution {
+            border-left: 3px solid var(--color-primary);
+            padding-left: 25px;
+        }
+
+        .game-contribution h3 {
+            color: var(--color-primary-light);
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+
+        /* Avancement du projet */
+        .game-progress {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 35px;
+        }
+
+        .game-progress__column {
+            padding-top: 20px;
+            border-top: 2px solid var(--color-primary);
+        }
+
+        .game-progress__column h3 {
+            font-size: 1.2rem;
+            margin-bottom: 18px;
+            color: var(--color-text);
+        }
+
+        .game-progress__column ul {
+            list-style: disc;
+            padding-left: 20px;
+            color: var(--color-text-muted);
+        }
+
+        .game-progress__column li {
+            margin-bottom: 12px;
+        }
+
+        /* =====================================
+           DOCUMENTS ET CAPTURES GAMESHELF
+           ===================================== */
+
+        .game-documents {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 25px;
+            margin-top: 25px;
+        }
+
+        .game-document {
+            margin: 0;
+            overflow: hidden;
+            border: 1px solid var(--color-border);
+            border-radius: 12px;
+            background: var(--color-bg-card);
+        }
+
+        .game-document img {
+            display: block;
+            width: 100%;
+            height: 300px;
+            object-fit: contain;
+            background: #f1f3f5;
+        }
+
+        .game-document figcaption {
+            padding: 15px;
+            color: var(--color-text-muted);
+            font-size: 0.9rem;
+        }
+
+        /* Technologies */
+        .game-tech {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .game-tech span {
+            padding: 9px 16px;
+            border: 1px solid var(--color-border);
+            border-radius: 8px;
+            color: var(--color-text);
+            background: var(--color-bg-card);
+            font-size: 0.9rem;
+        }
+
+        /* Bilan */
+        .game-bilan {
+            border-top: 1px solid var(--color-border);
+            padding-top: 35px;
+        }
+
+        /* Adaptation téléphone */
+        @media (max-width: 768px) {
+
+            #realisations > .container {
+                width: 100%;
+            }
+
+            .game-info,
+            .game-list,
+            .game-progress,
+            .game-documents {
+                grid-template-columns: 1fr;
+            }
+
+            .game-info {
+                gap: 20px;
+            }
+
+            .game-section {
+                margin-bottom: 45px;
+            }
+        }
+    </style>
 </head>
+
 <body>
+
+    <!-- =====================================
+         MENU PRINCIPAL
+         ===================================== -->
 
     <header class="header" id="header">
         <nav class="nav container">
+
             <a href="index.html" class="nav__logo">
                 N.P.<span class="nav__logo-accent">R</span>
             </a>
 
             <ul class="nav__menu" id="nav-menu">
-                <li><a href="index.html" class="nav__link">Accueil</a></li>
-                <li><a href="apropos.html" class="nav__link">À propos</a></li>
-                <li><a href="bts-sio.html" class="nav__link">BTS SIO</a></li>
-                <li><a href="competences.html" class="nav__link">Compétences</a></li>
-                <li><a href="realisations.html" class="nav__link active">Réalisations</a></li>
-                <li><a href="stages.html" class="nav__link">Stages</a></li>
-                <li><a href="veille.html" class="nav__link">Veille</a></li>
+
+                <li>
+                    <a href="index.html" class="nav__link">
+                        Accueil
+                    </a>
+                </li>
+
+                <li>
+                    <a href="apropos.html" class="nav__link">
+                        À propos
+                    </a>
+                </li>
+
+                <li>
+                    <a href="bts-sio.html" class="nav__link">
+                        BTS SIO
+                    </a>
+                </li>
+
+                <li>
+                    <a href="competences.html" class="nav__link">
+                        Compétences
+                    </a>
+                </li>
+
+                <li>
+                    <a href="realisations.html" class="nav__link active">
+                        Projets
+                    </a>
+                </li>
+
+                <li>
+                    <a href="stages.html" class="nav__link">
+                        Stages
+                    </a>
+                </li>
+
+                <li>
+                    <a href="veille.html" class="nav__link">
+                        Veille
+                    </a>
+                </li>
+
             </ul>
 
             <div class="nav__actions">
-                <button class="theme-toggle" id="theme-toggle" aria-label="Changer de thème">
+
+                <button class="theme-toggle"
+                        id="theme-toggle"
+                        aria-label="Changer de thème">
+
                     <span class="theme-toggle__icon--moon">🌙</span>
                     <span class="theme-toggle__icon--sun">☀️</span>
+
                 </button>
-                <button class="nav__burger" id="nav-burger" aria-label="Ouvrir le menu">
-                    <span></span><span></span><span></span>
+
+                <button class="nav__burger"
+                        id="nav-burger"
+                        aria-label="Ouvrir le menu">
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
                 </button>
+
             </div>
+
         </nav>
     </header>
 
     <main>
+
         <section class="section" id="realisations">
             <div class="container">
 
-                <div class="section__header fade-in">
-                    <span class="section__tag">Projets</span>
-                    <h2 class="section__title">Réalisations</h2>
-                    <p class="section__subtitle">
-                        Mes principaux projets réalisés
-                        dans le cadre du BTS SIO SLAM.
+                <!-- =====================================
+                     PRÉSENTATION DU PROJET
+                     ===================================== -->
+
+                <div class="game-header">
+
+                    <span class="game-label">
+                        Projet BTS SIO SLAM
+                    </span>
+
+                    <h1>GameShelf</h1>
+
+                    <p class="game-intro">
+                        Application web de gestion d'un catalogue
+                        de jeux vidéo. Elle permettra aux utilisateurs
+                        de découvrir des jeux, de gérer leur collection
+                        personnelle et de partager leurs avis.
                     </p>
-                </div>
 
-                <div class="projects-grid fade-in">
-
-                    <!-- PROJET 1 : PORTFOLIO -->
-                    <article class="project-card">
-
-                        <div class="project-card__image">
-                            <img src="assets/projet-portfolio.jpg"
-                                 alt="Capture d'écran du portfolio BTS SIO">
-                        </div>
-
-                        <div class="project-card__body">
-                            <h3>Portfolio BTS SIO</h3>
-
-                            <p>
-                                Site personnel présentant mon parcours,
-                                mes compétences, mes stages
-                                et ma veille technologique.
-                            </p>
-
-                            <div class="project-card__tags">
-                                <span>HTML5</span>
-                                <span>CSS3</span>
-                                <span>JavaScript</span>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- PROJET 2 : GAMESHELF -->
-                    <article class="project-card">
-
-                        <div class="project-card__image">
-                            <img src="assets/projet-gameshelf.jpg"
-                                 alt="Capture du projet GameShelf">
-                        </div>
-
-                        <div class="project-card__body">
-                            <h3>GameShelf — En cours</h3>
-
-                            <p>
-                                Application web de catalogue de jeux vidéo,
-                                avec gestion de collections personnelles
-                                et avis des utilisateurs.
-                                Projet réalisé en groupe.
-                            </p>
-
-                            <div class="project-card__tags">
-                                <span>Symfony</span>
-                                <span>PHP</span>
-                                <span>Twig</span>
-                                <span>MySQL</span>
-                            </div>
-                        </div>
-                    </article>
+                    <span class="game-status">
+                        ● Projet en cours de développement
+                    </span>
 
                 </div>
+
+                <!-- INFORMATIONS GÉNÉRALES -->
+
+                <div class="game-info">
+
+                    <div>
+                        <span>Formation</span>
+                        <strong>BTS SIO — 2e année SLAM</strong>
+                    </div>
+
+                    <div>
+                        <span>Type de projet</span>
+                        <strong>PPE3 — Projet encadré</strong>
+                    </div>
+
+                    <div>
+                        <span>Équipe</span>
+                        <strong>3 étudiants • 2026–2027</strong>
+                    </div>
+
+                </div>
+
+                <!-- =====================================
+                     OBJECTIFS DU PROJET
+                     ===================================== -->
+
+                <div class="game-section">
+
+                    <h2>Objectifs du projet</h2>
+
+                    <ul class="game-list">
+                        <li>Consulter un catalogue de jeux vidéo</li>
+                        <li>Rechercher des jeux par critères</li>
+                        <li>Créer un compte et se connecter</li>
+                        <li>Gérer une collection personnelle</li>
+                        <li>Donner son avis sur les jeux</li>
+                        <li>Administrer les données avec des CRUD</li>
+                    </ul>
+
+                </div>
+
+                <!-- =====================================
+                     MA CONTRIBUTION PERSONNELLE
+                     ===================================== -->
+
+                <div class="game-section">
+
+                    <h2>Ma contribution personnelle</h2>
+
+                    <div class="game-contribution">
+
+                        <h3>
+                            Gestion des utilisateurs et authentification
+                        </h3>
+
+                        <p>
+                            Dans notre groupe, je suis responsable
+                            de la partie utilisateurs et sécurité
+                            des accès à l'application.
+                        </p>
+
+                        <ul class="game-list" style="margin-top: 20px;">
+                            <li>Entité Utilisateur avec Doctrine</li>
+                            <li>CRUD des utilisateurs (prévu)</li>
+                            <li>Inscription et connexion (prévues)</li>
+                            <li>Gestion des rôles USER et ADMIN (prévue)</li>
+                            <li>Protection des pages administrateur (prévue)</li>
+                            <li>Validation des formulaires et tests (prévus)</li>
+                        </ul>
+
+                    </div>
+
+                </div>
+
+                <!-- =====================================
+                     AVANCEMENT DU PROJET
+                     ===================================== -->
+
+                <div class="game-section">
+
+                    <h2>Avancement de mon travail</h2>
+
+                    <div class="game-progress">
+
+                        <!-- Travail réalisé -->
+                        <div class="game-progress__column">
+
+                            <h3>Travail réalisé</h3>
+
+                            <ul>
+
+                                <li>
+                                    Création de l'entité
+                                    <strong>Utilisateur</strong>
+                                    et de son repository.
+                                </li>
+
+                                <li>
+                                    Ajout des champs :
+                                    nom, prénom, email,
+                                    password et roles.
+                                </li>
+
+                                <li>
+                                    Début de l'adaptation
+                                    aux interfaces de sécurité Symfony.
+                                </li>
+
+                                <li>
+                                    Création et utilisation de ma branche
+                                    Git <strong>utilisateur_connexion</strong>.
+                                </li>
+
+                                <li>
+                                    Premiers commits et envoi
+                                    du travail sur GitHub.
+                                </li>
+
+                            </ul>
+
+                        </div>
+
+                        <!-- Travail restant -->
+                        <div class="game-progress__column">
+
+                            <h3>Prochaines étapes</h3>
+
+                            <ul>
+
+                                <li>
+                                    Configurer la base MySQL
+                                    et réaliser les migrations.
+                                </li>
+
+                                <li>
+                                    Finaliser l'authentification Symfony.
+                                </li>
+
+                                <li>
+                                    Développer le CRUD des utilisateurs.
+                                </li>
+
+                                <li>
+                                    Mettre en place les rôles
+                                    et les autorisations.
+                                </li>
+
+                                <li>
+                                    Réaliser les tests
+                                    et intégrer notre travail commun.
+                                </li>
+
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- =====================================
+                     BASE DE DONNÉES
+                     ===================================== -->
+
+                <div class="game-section">
+
+                    <h2>Conception de la base de données</h2>
+
+                    <p>
+                        Le modèle conceptuel de données (MCD),
+                        conçu avec Looping, s'appuie sur
+                        quatre entités principales :
+                        <strong>
+                            Utilisateur, Jeu, Categorie et Plateforme
+                        </strong>.
+                    </p>
+
+                    <p style="margin-top: 15px;">
+                        Des associations permettent de relier
+                        les jeux aux collections des utilisateurs.
+                        Le MCD reste à valider définitivement.
+                    </p>
+
+                    <p style="margin-top: 15px;">
+                        Un fichier CSV contenant
+                        <strong>150 jeux vidéo</strong>
+                        a également été préparé
+                        pour alimenter le catalogue.
+                    </p>
+
+                </div>
+
+                <!-- =====================================
+                     DOCUMENTS ET RÉALISATIONS
+                     ===================================== -->
+
+                <div class="game-section">
+
+                    <h2>Documents et réalisations</h2>
+
+                    <p>
+                        Documents et captures de mon travail
+                        sur GameShelf. Le MCD est encore
+                        en cours de validation.
+                    </p>
+
+                    <div class="game-documents">
+
+                        <!-- IMAGE 1 : MCD LOOPING -->
+
+                        <figure class="game-document">
+
+                            <a href="images/mcd-gameshelf.webp"
+                               target="_blank"
+                               rel="noopener noreferrer">
+
+                                <img
+                                    src="images/mcd-gameshelf.webp"
+                                    alt="MCD du projet GameShelf réalisé avec Looping"
+                                    loading="lazy"
+                                >
+
+                            </a>
+
+                            <figcaption>
+                                MCD réalisé avec Looping — version de travail
+                            </figcaption>
+
+                        </figure>
+
+                        <!-- =====================================
+                             POUR AJOUTER UNE IMAGE PLUS TARD
+
+                             1. Mettre l'image dans le dossier images
+                             2. Copier le bloc figure ci-dessous
+                             3. Remplacer le nom et la description
+
+                        <figure class="game-document">
+
+                            <a href="images/ma-capture.png"
+                               target="_blank"
+                               rel="noopener noreferrer">
+
+                                <img
+                                    src="images/ma-capture.png"
+                                    alt="Description de la capture"
+                                    loading="lazy"
+                                >
+
+                            </a>
+
+                            <figcaption>
+                                Description de ma réalisation
+                            </figcaption>
+
+                        </figure>
+
+                        ===================================== -->
+
+                    </div>
+
+                </div>
+
+                <!-- =====================================
+                     TECHNOLOGIES UTILISÉES
+                     ===================================== -->
+
+                <div class="game-section">
+
+                    <h2>Technologies et outils</h2>
+
+                    <div class="game-tech">
+                        <span>PHP</span>
+                        <span>Symfony</span>
+                        <span>Twig</span>
+                        <span>Doctrine ORM</span>
+                        <span>MySQL</span>
+                        <span>HeidiSQL</span>
+                        <span>HTML / CSS</span>
+                        <span>Looping</span>
+                        <span>Git / GitHub</span>
+                        <span>GitHub Projects</span>
+                        <span>VS Code</span>
+                        <span>Codespaces</span>
+                    </div>
+
+                </div>
+
+                <!-- =====================================
+                     COMPÉTENCES DÉVELOPPÉES
+                     ===================================== -->
+
+                <div class="game-section game-bilan">
+
+                    <h2>Compétences développées</h2>
+
+                    <p>
+                        Ce projet me permet de progresser
+                        en développement web avec Symfony,
+                        en programmation orientée objet,
+                        en conception de bases de données
+                        et en gestion des utilisateurs.
+                    </p>
+
+                    <p style="margin-top: 15px;">
+                        Il me permet également de travailler
+                        en équipe, d'utiliser Git et GitHub
+                        et d'organiser les tâches
+                        avec un tableau Kanban.
+                    </p>
+
+                </div>
+
             </div>
         </section>
+
     </main>
 
+    <!-- =====================================
+         FOOTER
+         ===================================== -->
+
     <footer class="footer">
+
         <div class="container footer__content">
-            <p>© 2026 Naveen Petter Raj — Portfolio BTS SIO SLAM</p>
-            <p class="footer__school">Lycée Jean Vilar — Plaisir</p>
+
+            <p>
+                © 2026 Naveen Petter Raj —
+                Portfolio BTS SIO SLAM
+            </p>
+
+            <p class="footer__school">
+                Lycée Jean Vilar — Plaisir
+            </p>
+
         </div>
+
     </footer>
 
-    <button class="back-to-top" id="back-to-top" aria-label="Retour en haut">↑</button>
+    <!-- RETOUR EN HAUT -->
+
+    <button class="back-to-top"
+            id="back-to-top"
+            aria-label="Retour en haut">
+        ↑
+    </button>
+
     <script src="script.js"></script>
+
 </body>
 </html>

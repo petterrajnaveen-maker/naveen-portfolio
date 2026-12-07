@@ -1102,3 +1102,49 @@ h1, h2, h3, h4 {
 }
 
 }
+
+/* Sections déroulantes : projets et formation */
+.portfolio-disclosure-list { display: grid; gap: 14px; margin-top: 20px; }
+.portfolio-disclosure {
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    background: var(--color-bg-card);
+    overflow: hidden;
+}
+#realisations .portfolio-disclosure { margin-bottom: 16px; padding: 0; border-top: 1px solid var(--color-border); }
+.portfolio-disclosure > summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 20px 24px;
+    cursor: pointer;
+    list-style: none;
+    color: var(--color-text);
+    font-weight: 650;
+    font-size: 1.1rem;
+}
+.portfolio-disclosure > summary::-webkit-details-marker { display: none; }
+.portfolio-disclosure > summary::after { content: "+"; color: var(--color-primary-light); font-size: 1.45rem; line-height: 1; }
+.portfolio-disclosure[open] > summary::after { content: "−"; }
+.portfolio-disclosure[open] > summary { border-bottom: 1px solid var(--color-border); }
+.portfolio-disclosure > summary:focus-visible { outline: 2px solid var(--color-primary); outline-offset: -3px; }
+.portfolio-disclosure__body { padding: 24px; color: var(--color-text-muted); }
+.portfolio-disclosure__body > ul:not(.game-list) { list-style: disc; padding-left: 20px; }
+.portfolio-disclosure__body > ul:not(.game-list) > li { margin: 8px 0; }
+.portfolio-source { margin-top: 18px; font-size: .9rem; color: var(--color-text-muted); }
+.portfolio-source a, .portfolio-contact-card a:not(.btn) { color: var(--color-primary-light); overflow-wrap: anywhere; }
+
+/* Page contact */
+.portfolio-contact-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; max-width: 1000px; margin: 0 auto; }
+.portfolio-contact-card { display: flex; align-items: flex-start; gap: 18px; padding: 25px; border: 1px solid var(--color-border); border-radius: 12px; background: var(--color-bg-card); }
+.portfolio-contact-card > i { display: grid; place-items: center; flex: 0 0 44px; height: 44px; color: var(--color-primary-light); background: var(--color-bg-alt); border-radius: 10px; font-size: 1.25rem; }
+.portfolio-contact-card h2 { font-size: 1.12rem; margin-bottom: 8px; color: var(--color-text); }
+.portfolio-contact-card p { color: var(--color-text-muted); margin-bottom: 10px; }
+.portfolio-contact-wide { grid-column: 1 / -1; }
+#contact { min-height: 75vh; }
+@media (max-width: 768px) {
+    .portfolio-contact-grid { grid-template-columns: 1fr; }
+    .portfolio-disclosure > summary, .portfolio-disclosure__body { padding: 16px; }
+    .portfolio-contact-card { padding: 18px; }
+}

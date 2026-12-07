@@ -39,44 +39,60 @@
         </nav>
     </header>
 
-    <main>
-        <section class="hero" id="accueil">
-            <div class="container hero__container hero__container--no-photo">
-                <div class="hero__content fade-in">
-
-                    <p class="hero__greeting">
-                        Lycée Jean Vilar • Plaisir • 2025–2027
+    <main class="home-main">
+        <!-- Présentation -->
+        <section class="home-hero" id="accueil">
+            <div class="container home-hero__grid home-hero__grid--single">
+                <div class="home-intro">
+                    <p class="home-kicker"><span></span> Portfolio BTS SIO · SLAM</p>
+                    <h1>Naveen<br><span>Petter Raj</span></h1>
+                    <p class="home-subtitle">Étudiant en deuxième année de BTS SIO</p>
+                    <p class="home-description">
+                        Je développe mes compétences en programmation et en création
+                        d'applications. Je m'intéresse particulièrement à la
+                        cybersécurité et à l'intelligence artificielle.
                     </p>
-
-                    <h1 class="hero__title">Naveen Petter Raj</h1>
-
-                    <p class="hero__subtitle">
-                        Étudiant en BTS SIO — Option SLAM
-                    </p>
-
-                    <p class="hero__description">
-                        Étudiant en BTS SIO option SLAM au lycée Jean Vilar,
-                        je développe mes compétences en programmation,
-                        bases de données et développement d'applications.
-                        Je progresse à travers des projets concrets,
-                        des stages et une veille technologique régulière.
-                    </p>
-
-                    <div class="hero__buttons">
+                    <div class="home-actions">
                         <a href="realisations.html" class="btn btn--primary">
-                            Découvrir mes réalisations
+                            Découvrir mes projets <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </a>
-                        <a href="apropos.html" class="btn btn--outline">
-                            Mon parcours
-                        </a>
-                        <a href="documents/tableau-synthese-e5.pdf"
-                           class="btn btn--outline"
+                        <a href="documents/cv-naveen-petter-raj.pdf" class="btn btn--outline"
                            target="_blank" rel="noopener noreferrer">
-                            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
-                            Tableau de synthèse E5
+                            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Mon CV
+                        </a>
+                        <a href="documents/tableau-synthese-e5.pdf" class="btn btn--outline"
+                           target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Tableau de synthèse E5
                         </a>
                     </div>
+                    <a class="home-about-link" href="apropos.html">En savoir plus sur mon parcours <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                </div>
+            </div>
+        </section>
 
+        <!-- Accès rapides aux rubriques du portfolio -->
+        <section class="home-discover" aria-labelledby="home-discover-title">
+            <div class="container">
+                <div class="home-discover__heading">
+                    <span class="home-kicker">Mon portfolio</span>
+                    <h2 id="home-discover-title">Découvrir mon travail</h2>
+                </div>
+                <div class="home-links">
+                    <a class="home-link-card" href="realisations.html">
+                        <i class="fa-solid fa-code" aria-hidden="true"></i>
+                        <div><h3>Mes projets</h3><p>JeuxBiblio et mes réalisations en formation.</p></div>
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                    <a class="home-link-card" href="stages.html">
+                        <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+                        <div><h3>Mes stages</h3><p>Mes missions et expériences en entreprise.</p></div>
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                    <a class="home-link-card" href="veille.html">
+                        <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+                        <div><h3>Ma veille</h3><p>IA générative et sécurité bancaire.</p></div>
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
                 </div>
             </div>
         </section>

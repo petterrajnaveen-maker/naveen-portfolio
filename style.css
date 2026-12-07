@@ -1288,3 +1288,13 @@ h1, h2, h3, h4 {
     .home-facts > div { flex-wrap: wrap; }
     .home-profile { padding: 18px; }
 }
+
+
+/* Accueil sans encadré de profil */
+.home-hero__grid--single { grid-template-columns: minmax(0, 1fr); }
+.home-hero__grid--single .home-intro { max-width: 800px; }
+.home-hero:has(.home-hero__grid--single) {
+    min-height: calc(100svh - var(--header-height));
+    display: flex;
+    align-items: center;
+}

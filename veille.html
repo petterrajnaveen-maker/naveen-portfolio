@@ -110,6 +110,18 @@
                 grid-template-columns: 1fr;
             }
         }
+        /* Étude de cas : vidéo et chiffres clés */
+        #veille .veille-meta { font-size: .85rem; margin-bottom: 12px; }
+        .veille-video { margin-top: 20px; max-width: 860px; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 12px; background: #070b14; }
+        .veille-video iframe { width: 100%; height: 100%; border: 0; display: block; }
+        .veille-video-links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 15px; }
+        .veille-video-links > a:not(.btn), .veille-ref { color: var(--color-primary-light); font-size: .88rem; overflow-wrap: anywhere; }
+        .veille-chiffres { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; }
+        .veille-chiffres > div { background: var(--color-bg-card); border: 1px solid var(--color-border); border-radius: 12px; padding: 22px; }
+        .veille-chiffres strong { display: block; font-size: clamp(1.65rem,3vw,2.4rem); color: var(--color-primary-light); line-height: 1.3; }
+        .veille-chiffres span { display: block; color: var(--color-text-muted); font-size: .9rem; margin-top: 8px; }
+        #veille .portfolio-disclosure__body p { margin-bottom: 12px; }
+        @media (max-width: 640px) { .veille-chiffres { grid-template-columns: 1fr; } }
     </style>
 </head>
 
@@ -350,6 +362,97 @@
 
                 </div>
 
+                <!-- Étude de cas : enquête vidéo et recherches complémentaires -->
+                <div class="veille-partie" id="enquete-ia">
+                    <h3>Étude de cas — Les arnaques à l'IA</h3>
+                    <p class="veille-meta">Amistory · Mai 2026 · Vidéo d'enquête</p>
+                    <p>Cette enquête illustre les risques liés au clonage vocal, aux deepfakes et à la manipulation des internautes.</p>
+
+                    <div class="veille-video">
+                        <iframe src="https://www.youtube-nocookie.com/embed/PPYdAhBBF2I"
+                                title="Amistory : enquête sur les arnaques aux vidéos IA"
+                                loading="lazy"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                allowfullscreen></iframe>
+                    </div>
+                    <div class="veille-video-links">
+                        <a class="btn btn--outline btn--small" href="https://youtu.be/PPYdAhBBF2I" target="_blank" rel="noopener noreferrer">Voir la vidéo sur YouTube ↗</a>
+                        <a href="https://youtu.be/PPYdAhBBF2I?t=312" target="_blank" rel="noopener noreferrer">Passage sur les arnaques (vers 5 min)</a>
+                        <a href="https://youtu.be/PPYdAhBBF2I?t=3540" target="_blank" rel="noopener noreferrer">Provenance des contenus (vers 59 min)</a>
+                    </div>
+
+                    <div class="veille-bilan" style="margin-top: 24px;">
+                        <p><strong>Idée principale :</strong> les fraudeurs peuvent manipuler une personne pour qu'elle valide elle-même un paiement, sans nécessairement pirater le système bancaire.</p>
+                    </div>
+
+                    <h3 style="margin-top: 32px;">Exemples réels documentés</h3>
+                    <p class="veille-meta">Cas étudiés en complément de l'enquête vidéo.</p>
+                    <div class="portfolio-disclosure-list">
+                        <details class="portfolio-disclosure">
+                            <summary>Hong Kong, 2024 — 25 millions de dollars</summary>
+                            <div class="portfolio-disclosure__body">
+                                <p>Un salarié d'Arup a effectué des virements après une fausse visioconférence avec des dirigeants imités par deepfake.</p>
+                                <p><strong>À retenir :</strong> une vidéo ne suffit plus à garantir l'identité d'un interlocuteur.</p>
+                                <a class="veille-ref" href="https://www.ft.com/content/b977e8d4-664c-4ae4-8a8e-eb93bdf785ea" target="_blank" rel="noopener noreferrer">Source : Financial Times, 16 mai 2024 ↗</a>
+                            </div>
+                        </details>
+                        <details class="portfolio-disclosure">
+                            <summary>Singapour, 2025 — Plus de 499 000 dollars</summary>
+                            <div class="portfolio-disclosure__body">
+                                <p>Un directeur financier a été trompé par une réunion Zoom utilisant des deepfakes. La police a ensuite bloqué les fonds.</p>
+                                <p><strong>À retenir :</strong> vérifier les demandes de virement par un canal indépendant.</p>
+                                <a class="veille-ref" href="https://www.police.gov.sg/media-hub/news/2025/04/20250407_singapore_and_hong_kong_police_force_recover_over_%24670000_in_a_scam" target="_blank" rel="noopener noreferrer">Source : police de Singapour, 7 avril 2025 ↗</a>
+                            </div>
+                        </details>
+                        <details class="portfolio-disclosure">
+                            <summary>Fausses publicités — 35 millions de dollars</summary>
+                            <div class="portfolio-disclosure__body">
+                                <p>Des escrocs ont utilisé de fausses publicités de célébrités pour attirer des épargnants vers des placements frauduleux.</p>
+                                <p><strong>À retenir :</strong> vérifier la fiabilité des offres d'investissement.</p>
+                                <a class="veille-ref" href="https://www.theguardian.com/money/2025/mar/05/revealed-the-scammers-who-conned-savers-out-of-35m-using-fake-celebrity-ads" target="_blank" rel="noopener noreferrer">Source : The Guardian, 5 mars 2025 ↗</a>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="veille-partie">
+                    <h3>La fraude par manipulation en France</h3>
+                    <div class="veille-chiffres">
+                        <div><strong>516 M€</strong><span>Fraudes par manipulation en 2025</span></div>
+                        <div><strong>+34 %</strong><span>Par rapport à 2024</span></div>
+                        <div><strong>41,6 %</strong><span>De la fraude aux moyens de paiement en montant</span></div>
+                    </div>
+                    <p style="margin-top: 12px; font-size: .88rem;">Ces statistiques concernent toutes les fraudes par manipulation, pas uniquement celles utilisant l'IA.</p>
+                    <a class="veille-ref" href="https://acpr.banque-france.fr/fr/publications-et-statistiques/publications/rapport-de-lobservatoire-de-la-securite-des-moyens-de-paiement-2025" target="_blank" rel="noopener noreferrer">Source : Banque de France — rapport OSMP 2025, publié en septembre 2026 ↗</a>
+                </div>
+
+                <div class="veille-partie">
+                    <h3>Comment renforcer la sécurité ?</h3>
+                    <div class="veille-sources">
+                        <article class="veille-source">
+                            <h4>Authentification et vérifications</h4>
+                            <p>Authentification forte, contrôle du bénéficiaire et confirmation des demandes sensibles par un canal indépendant.</p>
+                            <a href="https://www.banque-france.fr/fr/communiques-de-presse/rapport-conjoint-de-labe-et-de-la-bce-relatif-la-fraude-sur-les-moyens-de-paiement-lauthentification" target="_blank" rel="noopener noreferrer">Banque de France ↗</a>
+                        </article>
+                        <article class="veille-source">
+                            <h4>Détection des fraudes</h4>
+                            <p>Analyse des transactions inhabituelles et détection de contenus manipulés. L'IA peut aussi aider à repérer les anomalies.</p>
+                            <a href="https://www.cnil.fr/fr/hypertrucage-deepfake" target="_blank" rel="noopener noreferrer">CNIL ↗</a>
+                        </article>
+                        <article class="veille-source">
+                            <h4>C2PA et provenance numérique</h4>
+                            <p>Des signatures cryptographiques permettent de vérifier certaines informations sur l'origine et l'historique d'un contenu. Elles ne prouvent pas que son message est vrai.</p>
+                            <a href="https://spec.c2pa.org/specifications/specifications/2.4/explainer/Explainer.html" target="_blank" rel="noopener noreferrer">Documentation C2PA ↗</a>
+                        </article>
+                        <article class="veille-source">
+                            <h4>Sensibilisation des utilisateurs</h4>
+                            <p>Ne pas agir dans l'urgence, vérifier l'identité de son interlocuteur et ne jamais valider une opération inconnue.</p>
+                            <a href="https://www.masecurite.interieur.gouv.fr/fr/fiches-pratiques/numerique/arnaques-utilisant-intelligence-artificielle-ia" target="_blank" rel="noopener noreferrer">Ministère de l'Intérieur ↗</a>
+                        </article>
+                    </div>
+                </div>
+
                 <!-- 5. PEARLTREES -->
 
                 <div class="veille-partie">
@@ -443,7 +546,7 @@
                         <article class="veille-source">
 
                             <h4>
-                                L'IA et la sécurité bancaire
+                                L'authentification forte face aux fraudes
                             </h4>
 
                             <p>
@@ -456,7 +559,7 @@
                                 par l'intelligence artificielle.
                             </p>
 
-                            <a href="https://www.banque-france.fr/fr/actualites/comment-lintelligence-artificielle-redessine-t-elle-la-securite-bancaire"
+                            <a href="https://www.banque-france.fr/fr/communiques-de-presse/rapport-conjoint-de-labe-et-de-la-bce-relatif-la-fraude-sur-les-moyens-de-paiement-lauthentification"
                                target="_blank"
                                rel="noopener noreferrer">
 

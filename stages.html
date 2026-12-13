@@ -197,6 +197,13 @@
                 gap: 15px;
             }
         }
+    
+        .stage-proofs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; align-items: start; }
+        .stage-proofs figure { margin: 0; padding: 18px; border: 1px solid var(--color-border); background: var(--color-bg-card); border-radius: 12px; }
+        .stage-proofs img { display: block; width: 100%; height: auto; border-radius: 8px; }
+        .stage-proofs figcaption { margin-top: 16px; }
+        .stage-proofs figcaption p { font-size: .9rem; margin: 8px 0 0; }
+        @media (max-width: 768px) { .stage-proofs { grid-template-columns: 1fr; } }
     </style>
 </head>
 
@@ -379,6 +386,27 @@
                     </article>
 
                 </div>
+
+                <!-- JUSTIFICATIFS GOOGLE BUSINESS PROFILE -->
+                <section id="preuves-google" class="stage-video" aria-labelledby="preuves-google-title">
+                    <span class="stage-label">Justificatifs — Mission 03</span>
+                    <h2 id="preuves-google-title">Google Business Profile</h2>
+                    <p>La fiche d'établissement permet de présenter l'entreprise et d'améliorer sa visibilité dans les recherches locales.</p>
+                    <div class="stage-proofs">
+                        <figure>
+                            <a href="images/fiche-activite.png" target="_blank" rel="noopener noreferrer">
+                                <img src="images/fiche-activite.png" alt="Catégories d'activité de la fiche Google de Your Next Car" width="765" height="702" loading="lazy">
+                            </a>
+                            <figcaption><strong>Gestion de la fiche d'établissement</strong><p>Catégorie principale : courtier automobile. Catégories complémentaires : garage automobile et vendeur de voitures d'occasion.</p></figcaption>
+                        </figure>
+                        <figure>
+                            <a href="images/resultats-fiche-activite.png" target="_blank" rel="noopener noreferrer">
+                                <img src="images/resultats-fiche-activite.png" alt="Statistiques des recherches ayant affiché la fiche Google" width="634" height="468" loading="lazy">
+                            </a>
+                            <figcaption><strong>Suivi de la visibilité</strong><p>La capture affiche 729 recherches et une hausse de 33 % par rapport à juillet–novembre 2025. Elle présente aussi les mots-clés utilisés pour trouver l'entreprise.</p><p>Ces statistiques concernent la fiche de l'entreprise ; elles ne mesurent pas uniquement mon travail pendant le stage.</p></figcaption>
+                        </figure>
+                    </div>
+                </section>
 
                 <!-- VIDÉO -->
                 <div class="stage-video">
